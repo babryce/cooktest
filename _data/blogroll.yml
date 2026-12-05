@@ -1,0 +1,5 @@
+- name: Google
+  url: https://google.com
+
+- name: Example Link Two
+  url: https://example.com

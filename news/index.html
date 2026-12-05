@@ -1,4 +1,43 @@
 ---
-layout: home
-collectionpage: posts
+layout: default
+title: News
 ---
+<main class="main container">
+  <div class="news-content">
+    <ul class="list list--posts">
+      {% assign posts_list = paginator.posts | default: site.posts %}
+      {% for post in posts_list %}
+        <li class="item item--post">
+          <article class="article article--post typeset">
+            <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+            <p class="small">{{ post.date | date: "%B %-d, %Y" }}</p>
+            {{ post.content }}
+          </article>
+        </li>
+      {% endfor %}
+    </ul>
+
+    {% if paginator.total_pages > 1 %}
+      <nav class="nav nav--paginator">
+        {% if paginator.previous_page %}
+          <a href="{{ paginator.previous_page_path | prepend: site.baseurl }}" class="pagination pagination--previous">&laquo; Previous</a>
+        {% endif %}
+
+        <span class="pagination pagination--counter">Page: {{ paginator.page }} of {{ paginator.total_pages }}</span>
+
+        {% if paginator.next_page %}
+          <a href="{{ paginator.next_page_path | prepend: site.baseurl }}" class="pagination pagination--next">Next &raquo;</a>
+        {% endif %}
+      </nav>
+    {% endif %}
+  </div>
+
+  <aside class="news-sidebar">
+    <h2>Blogroll</h2>
+    <ul>
+      {% for item in site.data.blogroll %}
+        <li><a href="{{ item.url }}">{{ item.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </aside>
+</main>

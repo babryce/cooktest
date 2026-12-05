@@ -2,15 +2,33 @@
 body {
   background: $backgroundColour;
   color: $bodyColour;
+  font-family: 'Lucida Sans Unicode', 'Lucida Sans', 'Trebuchet MS', 'Lucida Grande', Verdana, Arial, Tahoma, Helvetica, sans-serif;
+  line-height: 1.5em;
   height: 100%;
   display: flex;
   @include flex-direction(column);
   overflow-x: hidden;
 }
 
+h1, h2, h3, h4 {
+  font-family: Georgia, 'Trebuchet MS', 'Lucida Sans', Verdana, Arial, Tahoma, Helvetica, sans-serif;
+  color: $headingColour;
+  font-weight: normal;
+}
+
+a:link, a:visited {
+  color: $linkColour;
+  text-decoration: none;
+}
+
+a:hover, a:active {
+  color: $hoverColour;
+  text-decoration: none;
+}
+
 .container {
   width: 90%;
-  max-width: 900px;
+  max-width: 960px;
   margin: 0 auto;
 }
 
@@ -36,7 +54,8 @@ body {
 
 .header {
   @include flex(0, 0, auto);
-  background: darken($backgroundColour, 10%);
+  background: transparent;
+  border-bottom: 1px solid #cccccc;
 }
 
 .logo {
@@ -57,7 +76,7 @@ body {
 }
 
 .footer {
-  border-top: 1px solid darken($backgroundColour, 15%);
+  border-top: 1px solid #cccccc;
 }
 
 
@@ -76,28 +95,77 @@ body {
 }
 
 
-// Main content
+// Main content (Two-column layout matching Basic2Col)
 .main {
   @include flexbox;
   @include flex-direction(column);
   @include flex(1, 0, auto);
+  margin-top: 1rem;
   margin-bottom: 1.6rem;
   @include breakpoint(break-1) {
     @include flex-direction(row);
+    @include justify-content(space-between);
+    @include align-items(flex-start);
+  }
+}
+
+.news-content {
+  width: 100%;
+  @include breakpoint(break-1) {
+    width: 67%;
+  }
+}
+
+.news-sidebar {
+  width: 100%;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  @include breakpoint(break-1) {
+    width: 25%;
+    margin-top: 0;
+  }
+  h2 {
+    margin: 5px 0 0;
+    padding: 4px 0;
+    font-size: 1.1rem;
+    color: $headingColour;
+  }
+  ul {
+    list-style-type: none;
+    margin: 2px 0;
+    padding: 0;
+  }
+  li {
+    margin: 0;
+    padding: 3px 0;
+    border-bottom: 1pt solid #eeeeee;
   }
 }
 
 
-// Lists
+// Lists & Posts
 .list {
   &--posts {
     list-style: none;
+    padding-left: 0;
   }
   &--nav {
     list-style: none;
   }
   .item--post {
     margin-left: 0;
+    margin-bottom: 2rem;
+    h2 {
+      border-bottom: 1pt solid #eeeeee;
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+      a:link, a:visited {
+        color: $headingColour;
+      }
+      a:hover, a:active {
+        color: #999999;
+      }
+    }
   }
 }
 
@@ -121,6 +189,7 @@ body {
 img {
   max-width: 100%;
   height: auto;
+  border: 1pt solid #eeeeee;
 }
 
 audio,
@@ -156,6 +225,7 @@ video {
   }
   hr {
     width: 100%;
+    border: 1px solid #cccccc;
   }
   li {
     > p {
