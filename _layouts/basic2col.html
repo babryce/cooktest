@@ -11,9 +11,8 @@
 	<title>{{ site.blog_title }} : {{ page.title }}</title>
 	{% endif %}
 
-	<style type="text/css" media="screen">
-		@import url( {{ "/assets/basic2col.css" | relative_url }} );
-	</style>
+	{% comment %} site.baseurl is already an absolute URL here, so don't use the relative_url filter. {% endcomment %}
+	<link rel="stylesheet" type="text/css" media="screen" href="{{ site.baseurl }}/assets/basic2col.css" />
 </head>
 
 <body id="custom">
