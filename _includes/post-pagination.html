@@ -1,17 +1,8 @@
-<nav class="nav  nav--paginator">
-
-  {% if paginator.previous_page %}
-    <a href="{{ site.baseurl }}{{ paginator.previous_page_path }}" class="pagination  pagination--previous">&larr; Previous</a>
-  {% else %}
-    <span class="pagination  pagination--previous">&larr; Previous</span>
-  {% endif %}
-
-  <span class="pagination  pagination--counter">Page: {{ paginator.page }} of {{ paginator.total_pages }}</span>
-
-  {% if paginator.next_page %}
-    <a href="{{ site.baseurl }}{{ paginator.next_page_path }}" class="pagination  pagination--next">Next &rarr;</a>
-  {% else %}
-    <span class="pagination  pagination--next">Next &rarr;</span>
-  {% endif %}
-
-</nav>
+{% comment %}
+  WordPress-style paging like humbug: "&laquo; Previous" goes to OLDER posts, "Next &raquo;" to NEWER ones.
+  A link only appears when there is somewhere to go.
+{% endcomment %}
+<div id="pagenav">
+	{% if paginator.next_page %}<a href="{{ site.baseurl }}{{ paginator.next_page_path }}" ><span class="left">&laquo; Previous</span></a>{% endif %}
+	{% if paginator.previous_page %}<a href="{{ site.baseurl }}{{ paginator.previous_page_path }}" ><span class="right">Next &raquo;</span></a>{% endif %}
+</div>
