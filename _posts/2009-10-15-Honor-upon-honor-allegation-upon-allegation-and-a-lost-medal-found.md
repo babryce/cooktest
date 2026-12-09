@@ -2,6 +2,7 @@
 title: "Honor upon honor, allegation upon allegation, and a lost medal found."
 category: General
 ---
+[
 
 **![Frederick Cook in NY](http://babryce.com/cooktest/assets/Frederick-Cook-in-NY-150x150_4AlG.jpg "Frederick Cook in NY")*A Busy Week***
 
@@ -37,3 +38,4 @@ The whereabouts of the medal was unknown until it was uncovered in the collectio
 
 This photograph of the medal appears on the website of the Frederick A. Cook Society, where it can be viewed for an [enlargement of its details](http://www.cookpolar.org/arcticclubmedal-enlargement.htm).
 
+]

@@ -2,6 +2,7 @@
 title: "The Cook-Peary files: February 15, 1910: Dunkle & Loose: a parting letter and a belated appearance"
 category: General
 ---
+[
 
 This is the 17th in a series examining significant unpublished documents related to the Polar Controversy.
 
@@ -31,3 +32,4 @@ The origins of the picture can be surmised from the back of the photo, which bea
 
 *The Loose letter is in the Peary Family Papers at NARA II, College Park, Md.  The photo of Dunkle and Loose is the possession of the author.*
 
+]

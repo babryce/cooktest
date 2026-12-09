@@ -2,6 +2,7 @@
 title: "An Excursion to Ealge Island"
 category: General
 ---
+[
 
 ![Eagle Island](http://babryce.com/cooktest/assets/Eagle-Island4_3nNc.jpg "Eagle Island")
 
@@ -63,7 +64,7 @@ The island itself has a series of hiking trails that take you through its landsc
 
 Peary’s other “bombproof” that housed his office suffered a collapse of its roof. It was restored from photographs to the way it appeared in Peary’s time in 1992.  It wasn’t open; this is a view through the window.  Peary is shown working at his desk in this same room.
 
-![Peary's study](http://babryce.com/cooktest/assets/Peary-in-his-study-300x280_3nNc.jpg "Peary in his study")
+![Peary's study](http://babryce.com/cooktest/assets/Pearys-study-250x300_3nNc.jpg "Peary's study")![Peary in his study](http://babryce.com/cooktest/assets/Peary-in-his-study-300x280_3nNc.jpg "Peary in his study")
 
 Atop the house’s roof is a weathervane cut in the shape of the S.S. *Roosevelt*, the special ice ship Peary had built in 1905, which he used on his last two attempts to reach the North Pole.
 
@@ -79,3 +80,4 @@ On the return, the fog held fast, but we were able to get a glimpse of Fort Gorg
 
 Since our excursion a small museum was opened in 2012, and the site was designated a National Historic Site in 2014.
 
+]

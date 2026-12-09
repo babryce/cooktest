@@ -2,6 +2,7 @@
 title: "Polar Controversy Literature: Part 11: The 1920s: Green and Bartlett"
 category: General
 ---
+[
 
 ![Peary's grave](http://babryce.com/cooktest/assets/Pearys-grave_hzBa.jpg "Peary's grave")
 
@@ -32,3 +33,4 @@ In 1928, Bob Bartlett, captain of Peary’s ship Roosevelt, who had accompanied 
 
 The Reverend Hayes was a keen student of Polar subjects, and the book in which this critique appeared was about to become a potent factor in raising doubts, and convincing many in Europe, that Peary’s claim to the North Pole was simply invalid.
 
+]

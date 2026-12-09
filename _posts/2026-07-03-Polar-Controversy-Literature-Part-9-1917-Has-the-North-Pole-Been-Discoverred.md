@@ -2,6 +2,7 @@
 title: "Polar Controversy Literature Part 9: 1917: Has the North Pole Been Discoverred?"
 category: General
 ---
+[
 
 ![Has the North Pole been discovered](http://babryce.com/cooktest/assets/Has-the-North-Pole-been-discovered_hzBa.jpg "Has the North Pole been discovered")
 
@@ -13,7 +14,8 @@ What certainly must be considered the most influential book ever published about
 
 By 1917, when Hall published his book under the title, *Has the North Pole Been Discovered?*, he had not only more than six years of  his own research behind it, but also had the benefit of reading a series of “extension of remarks” speeches placed in the *Appendix to the Congressional Record*, that appeared there between 1914-1916. Although their authors were supposedly US representatives from Kentucky, Illinois and North Dakota, they had all been written by Dr. Cook’s personal lobbyist, Ernest C. Rost. Rost had done his work brilliantly, especially the speeches written for Henry Helgesen’s signature. One contained Peary’s devastating, doubt-raising testimony in full, which he had given before Congress concerning his polar journey. The others not only attacked Peary’s polar claim; they systematically assailed his entire career, insinuating that there was plenty of precedent for a false claim to have discovered the North Pole by showing that Peary had made numerous false or dubious claims on all of his previous expeditions as well.
 
-The analysis of Hall’s book, which I published in *Cook & Peary, the Polar Controversy, resolved* in 1997, needs nothing added to it here:![HNPBD 1](http://babryce.com/cooktest/assets/hnpbd-23-683x1024_hzBa.jpg "hnpbd 2")
+The analysis of Hall’s book, which I published in *Cook & Peary, the Polar Controversy, resolved* in 1997, needs nothing added to it here:![HNPBD 1](http://babryce.com/cooktest/assets/HNPBD-11-1023x607_hzBa.jpg "HNPBD 1")![hnpbd 2](http://babryce.com/cooktest/assets/hnpbd-23-683x1024_hzBa.jpg "hnpbd 2")
 
 ![hnpbd 3](http://babryce.com/cooktest/assets/hnpbd-31-694x1024_hzBa.jpg "hnpbd 3")
 
+]

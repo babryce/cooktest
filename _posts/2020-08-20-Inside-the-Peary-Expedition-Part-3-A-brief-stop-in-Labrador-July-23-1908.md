@@ -2,10 +2,11 @@
 title: "Inside the Peary Expedition: Part 3: A brief stop in Labrador, July 23, 1908"
 category: General
 ---
+[
 
 ![Turnavik](http://babryce.com/cooktest/assets/Turnavik_8p6-.jpg "Turnavik")
 
-![Labrador 1](http://babryce.com/cooktest/assets/Labrador-21-754x1024_8p6-.jpg "Labrador 2")
+![Labrador 1](http://babryce.com/cooktest/assets/Labrador-1-653x1024_8p6-.jpg "Labrador 1")![Labrador 2](http://babryce.com/cooktest/assets/Labrador-21-754x1024_8p6-.jpg "Labrador 2")
 
 on board the Roosevelt,  
 off Turnavik, Labrador  
@@ -56,3 +57,4 @@ Ross Marvin
 
 \* No such letter was included among the copies given to the author by Silas H. Ayer III.
 
+]

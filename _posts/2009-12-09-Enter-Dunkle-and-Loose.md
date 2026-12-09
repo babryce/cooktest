@@ -2,6 +2,7 @@
 title: "Enter Dunkle and Loose."
 category: General
 ---
+[
 
 ![dunkle-and-loose](http://babryce.com/cooktest/assets/dunkle-and-loose_4AlG.jpg "dunkle-and-loose")
 
@@ -23,3 +24,4 @@ Time would soon tell, however, which speculations were correct, because Cook’s
 
 All those who had followed the Polar Controversy for more than three months, now awaited for the Danish decision.
 
+]

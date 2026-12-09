@@ -2,6 +2,7 @@
 title: "Dr. Cook Artifacts 7: Dr. Cook at the Movies"
 category: General
 ---
+[
 
 Not long after returning to the United States from nearly a year of “exile,” in December 1910, Dr. Cook went to Chicago, then the center of the film industry.
 
@@ -19,7 +20,7 @@ Once finished, Cook took out a full page ad in the trade publication, *Moving Pi
 
 In this same issue the film was featured in a two page spread critiquing and publicizing the film.
 
-![Cook film 1.jpg](http://babryce.com/cooktest/assets/Cook-film-2.jpg_-4zE.png "Cook film 2.jpg")
+![Cook film 1.jpg](http://babryce.com/cooktest/assets/Cook-film-1.jpg_-4zE.png "Cook film 1.jpg")![Cook film 2.jpg](http://babryce.com/cooktest/assets/Cook-film-2.jpg_-4zE.png "Cook film 2.jpg")
 
 When I was writing *Cook & Peary* in the early 1990s, Cook’s film had been completely forgotten. I learned of it first from an ad that appeared in the *New York Herald* advertising Cook’s appearance in which he first showed the film at Oscar Hammerstein’s Manhattan Opera House on February 12, 1911. Then while studying the Peary papers at the National Archives I came across a stenographic report of Cook’s performance and a blow by blow description of the film, commissioned by Herbert L. Bridgman, Secretary of the Peary Arctic Club and sent to Peary.
 
@@ -35,3 +36,4 @@ As can be seen from this letter to Cook from John W. Ruskin, a then popular lect
 
 **The letter is in the Papers of Frederick A. Cook held in the manuscript division of the Library of Congress.**
 
+]

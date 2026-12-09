@@ -2,6 +2,7 @@
 title: "The Cook-Peary Files: March 20, 1894: Dr. Cook makes an odd invitation"
 category: General
 ---
+[
 
 *This is the 15th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -46,3 +47,4 @@ For details of this expedition and the convoluted reasons why John Verhoeff met 
 
 *The original Cook letter is among the Verhoeff papers held at the Filson Club, in Louisville, KY.*
 
+]

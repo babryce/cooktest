@@ -2,6 +2,7 @@
 title: "The Cook-Peary Files: General Hubbard’s Munificence: Special Investigation #2140/#5039"
 category: General
 ---
+[
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -41,3 +42,4 @@ Cook embarked on an expedition aimed at climbing Mt. Everest at about this time,
 
 **The Burns Agency documents are samples of scores of them that are among Peary’s papers, record group XP, at NARA II.**
 
+]

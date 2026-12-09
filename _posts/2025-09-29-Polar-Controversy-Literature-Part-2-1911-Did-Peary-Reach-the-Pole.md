@@ -2,6 +2,7 @@
 title: "Polar Controversy Literature Part 2: 1911: Did Peary Reach the Pole?"
 category: General
 ---
+[
 
 *This is the second in an occasional series that will examine the published literature in book form relevant to the details of the Polar Controversy. These books will be discussed in the order they were published.*
 
@@ -33,3 +34,4 @@ In any case, in his introduction he stated that his motivation in writing the bo
 
 Whether or not he actually felt Peary was guiltless in 1911, twenty-five years later Lewin would write another book on the same subject, and in the interim had found cause to eat every word of this earlier evaluation of Peary’s character.
 
+]

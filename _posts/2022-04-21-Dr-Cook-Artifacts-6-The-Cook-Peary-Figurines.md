@@ -2,6 +2,7 @@
 title: "Dr. Cook Artifacts 6: The Cook-Peary Figurines"
 category: General
 ---
+[
 
 Happy 113th Anniversary of Dr. Cook’s non-arrival at the North Pole.
 
@@ -21,7 +22,7 @@ Here is a strip of photos showing the figurine from all sides and in detail.
 
 The piece is found in two sizes; one is 3.75 inches x 5.5; the other is 4.5 inches by 6.25. Whether these are both original 1909 figures is not certain. One or the other may be a later copy. That there are later copies is suggested by the wide difference in the quality and color of the painted decoration on this figurine. All of these German porcelain exports were hand painted before firing, but in the portrait mugs these decorations are much more uniform in color and quality. Several specimens are shown here to illustrate this point. I suspect the cruder looking pieces are not originals.
 
-![North-Pole-Ex7878plorers-Peary-Cook-Globe-pic-1A-720 10.10-634-727272](http://babryce.com/cooktest/assets/new8-20-16007008_6uWI.jpg "new8-20-16007008")
+![North-Pole-Ex7878plorers-Peary-Cook-Globe-pic-1A-720 10.10-634-727272](http://babryce.com/cooktest/assets/North-Pole-Ex7878plorers-Peary-Cook-Globe-pic-1A-720-1_6uWI.webp "North-Pole-Ex7878plorers-Peary-Cook-Globe-pic-1A-720 10.10-634-727272")![new8-20-16007008](http://babryce.com/cooktest/assets/new8-20-16007008_6uWI.jpg "new8-20-16007008")
 
 At least one specimen exists that does not have the granular coating on the explorers fur suits and the faces are not decorated, but left plain white. This piece allows an appreciation of the care taken to realistically reproduce each of the explorers facial features on this item. Cook’s face, for instance, even takes into account the droop in his right eyelid, that gave his face an asymmetrical, quizzical expression.
 
@@ -51,3 +52,4 @@ The faces are less true to the explorers actual features than the previous piece
 
 Again, Cook looks confident, while Peary looks dismayed. Although born in New York, Cook was a pure German, the son of two recent immigrants, so naturally he would be favored in Germany over Peary.
 
+]

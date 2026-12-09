@@ -2,6 +2,7 @@
 title: "The Cook-Peary Files: October 20, 1909: Dr. Cook Receives Victor’s offer"
 category: General
 ---
+[
 
 *This is the 12th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -11,7 +12,7 @@ On October 6th they offered him $1,000 for this record, enclosing a check and se
 
 Apparently, his telegram in reply to this offer was not clear on the exclusivity of their rights. So they wrote to him again on October 20, clarifying exactly what they wanted and sweetening the deal by adding 10% of the price of each record sold to be added to the $1,000 originally offered.
 
-![Victor 1](http://babryce.com/cooktest/assets/Victor-2-1023x754_omLw.jpg "Victor 2")
+![Victor 1](http://babryce.com/cooktest/assets/Victor-1-697x1024_omLw.jpg "Victor 1")![Victor 2](http://babryce.com/cooktest/assets/Victor-2-1023x754_omLw.jpg "Victor 2")
 
 It should be understood that $1,000 in 1909 had the approximate buying power of $27,000 dollars today. Not bad for 4 minutes and 20 seconds of work!
 
@@ -23,3 +24,4 @@ The record was not on sale for long, less than two months. Dr. Cook’s failure 
 
 *The letter can be found among the papers of Frederick A. Cook now held at the Library of Congress.*
 
+]

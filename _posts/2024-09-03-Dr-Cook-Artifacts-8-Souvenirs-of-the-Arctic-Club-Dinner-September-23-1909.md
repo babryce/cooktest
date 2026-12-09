@@ -2,6 +2,7 @@
 title: "Dr. Cook Artifacts 8: Souvenirs of the Arctic Club Dinner, September 23, 1909."
 category: General
 ---
+[
 
 In the wake of his triumphal return to New York, and despite Peary’s charges that Cook’s prior claim to the North Pole was a “gold brick,” the Arctic Club of America decided on a gala dinner in his honor to be held on September 23 at the Waldorf-Astoria. A grand assembly of 1,185 guests in formal dress who had paid anywhere from $5-$30 for the privilege, thronged the vast banquet hall of the hotel, festooned with intertwined flags of the United States and Denmark. Cook, escorted by the club’s sitting president, retired Admiral Winfield Scott Schley, shook hands with more than 600 of them at the preliminary reception in the Astor Gallery before sitting down to dinner.
 
@@ -62,11 +63,11 @@ This description is not quite correct. The medal was was not ready in time for t
 
 Cook’s membership in the Arctic Club was not “revoked” when he failed to prove his claim. The official reason given for dropping him from its rolls was for “non-payment of dues.”
 
-![Arctic Club medal](http://babryce.com/cooktest/assets/Cook-medal-light-background-1_-4zE.jpg "Cook medal light background 1")
+![Arctic Club medal](http://babryce.com/cooktest/assets/Arctic-Club-medal_-4zE.jpg "Arctic Club medal")![Cook medal light background 1](http://babryce.com/cooktest/assets/Cook-medal-light-background-1_-4zE.jpg "Cook medal light background 1")
 
 The medal is 2 ½ inches in diameter. On the obverse Cook is shown, standing within the rings of latitude culminating in the North Pole, holding an American flag. Around the edges can be seen the lands bordering on the Arctic Ocean. It bears the inscriptions “April 21, 1908,” the date Cook claimed to have been at the Pole, and within that “F.A. Cook.” A copyright notice and the artist’s name are in incurse letters at the bottom edge.
 
-![Arctic club medal 2](http://babryce.com/cooktest/assets/Cook-medal-light-backgrund-2_-4zE.png "Cook medal light backgrund 2")
+![Arctic club medal 2](http://babryce.com/cooktest/assets/Arctic-club-medal-2_-4zE.jpg "Arctic club medal 2")![Cook medal light backgrund 2](http://babryce.com/cooktest/assets/Cook-medal-light-backgrund-2_-4zE.png "Cook medal light backgrund 2")
 
 The reverse bears the inscription: “APPROVED BY / THE / ARCTIC CLUB / OF / AMERICA / SEPT. 23 / 1909.”, the date being engraved in incurse letters after the medal was struck.
 
@@ -76,3 +77,4 @@ The reverse bears the inscription: “APPROVED BY / THE / ARCTIC CLUB / OF / AME
 
 **The photos of the medal are courtesy of the Missouri Historical Society of St. Louis, MO.**
 
+]

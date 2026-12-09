@@ -2,6 +2,7 @@
 title: "The Cook-Peary files: October 15, 1909: The Parker-Browne testimony, part 3"
 category: General
 ---
+[
 
 *This is the 9th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -15,7 +16,7 @@ Some additional elements of Browne’s testimony are noted below.
 
 ![Explorers Club 9](http://babryce.com/cooktest/assets/Explorers-Club-95-666x1024_lewA.jpg "Explorers Club 9")
 
-![Explorers Club 10](http://babryce.com/cooktest/assets/Explorers-Club-12-736x1024_lewA.jpg "Explorers Club 12")
+![Explorers Club 10](http://babryce.com/cooktest/assets/Explorers-Club-101-699x1024_lewA.jpg "Explorers Club 10")![Explorers Club 10](http://babryce.com/cooktest/assets/Explorers-Club-10-699x1024_lewA.jpg "Explorers Club 10")![Explorers Club 12](http://babryce.com/cooktest/assets/Explorers-Club-12-736x1024_lewA.jpg "Explorers Club 12")
 
 As to Cook’s observation of possible routes up McKinley, ironically, he had a very good view of the mountain from the top of the Fake Peak, and this, combined with his observations made three years previously through binoculars from the snout of Muldrow Glacier, probably served as the basis for the route he subsequently claimed. Unfortunately he seems to have failed to realize that the ridge he observed from each of these locations was not the same ridge, as he thought, but two different parallel ridges with a gulf between them, leading to many of the baffling statements he later published about his route up the “Northeast Ridge.” Here is the view he had of McKinley from Fake Peak from a larger photo now held by the Ohio State University Archives, and first published in DIO in 1997.
 
@@ -31,9 +32,10 @@ Browne’s statement regarding the route taken by Cook and Barrill from the fork
 
 There is considerable evidence by eyewitnesses, one a business partner of Barrill’s, that Barrill stated to a number of people that he actually made the climb with Cook and displayed his diary, which corroborates Cook’s account, as evidence that he did. The statements mentioned here are no more than third party hearsay.
 
-![Explorers Club 15](http://babryce.com/cooktest/assets/Explorers-Club-16-740x1023_lewA.jpg "Explorers Club 16")
+![Explorers Club 15](http://babryce.com/cooktest/assets/Explorers-Club-15-841x1024_lewA.jpg "Explorers Club 15")![Explorers Club 16](http://babryce.com/cooktest/assets/Explorers-Club-16-740x1023_lewA.jpg "Explorers Club 16")
 
 The height of Mt. McKinley as determined by Russell Porter’s triangulations was almost identical the the height Cook published in his book. They were only off by a few feet of the actual height.
 
 Cook’s lawyer’s name was H. Wellington Wack, not “Watch.” He did indeed go to the wrong place and so did not put in an appearance that day. Wack appeared with Cook at the club’s rooms at 11 AM on October 17, 1909, instead. Cook did not testify in detail before the committee at this time, pleading that he had no access to his diary of he 1906 expedition since 1908 and wasn’t even sure where it was. He asked for a delay to take care of his commitments for a lecture tour of the Western states and to put his records and photos in order before giving testimony to the committee. The committee agreed to grant him this respite, but he never fulfilled his agreement to lay the records before the committee, including his original diary and negatives of his Alaska photographs. Cook was dropped from the membership of the Explorers Club in December 1909, some said for his false claim of having climbed Mt. McKinley, others that he was dropped merely for “non-payment of dues.”
 
+]

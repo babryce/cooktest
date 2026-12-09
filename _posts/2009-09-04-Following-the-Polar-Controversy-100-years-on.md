@@ -2,6 +2,7 @@
 title: "Following the Polar Controversy 100 years on."
 category: General
 ---
+[
 
 In September 1909, the name of Frederick Albert Cook was on the lips of the entire civilized world. Some said he was the greatest of heroes; others said he was the greatest of scoundrels. To this day Cook remains the most controversial figure in the history of exploration, and his claim to have been the first to the North Pole, besting Robert E. Peary by nearly a year, started the great Polar Controversy. The story made headlines for nearly four months and the dispute over which or either reached the Pole is now in its 100th year.   It was to become, quite literally, the story of the century.
 
@@ -19,3 +20,4 @@ It is difficult today to imagine the sensation the dispute between Cook and Pear
 
 You can follow the events that were front page news every day between those two points in time in the feature of the *New York Times* called **[TimesTraveler](http://timestraveler.blogs.nytimes.com/2009/09/04/admiral-challenges-pole-claim-as-cooked-up/).** There you can see the actual stories that ran in that paper a century ago. But you should keep this in mind, so as not to loose your perspective: the coverage in the *Times* was at first largely doubtful to Cook, since the *Times* had paid Peary in advance the equivalent of $80,000 for the story of his attempt to reach the Pole, and wanted its investment to be worth something, when and if Peary returned. Also, William Reich, one of the editors at the paper, had a personal score to settle and badly wanted to get even with the owner of the *New York Herald*, James Gordon Bennett, to whose paper Cook sent his first telegram offering it the exclusive story of his polar attainment. And when Peary did return assuring the world that Cook’s story was a fake, Reich worked directly with Peary to undermine Cook’s credibility.  So there was more to it than an interest in “Whatever the truth is,” as Steffens noted.
 
+]

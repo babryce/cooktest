@@ -2,6 +2,7 @@
 title: "The Doctor’s Danish Denouement."
 category: General
 ---
+[
 
 ![Discovered!](http://babryce.com/cooktest/assets/Discovered2-195x300_4AlG.jpg "Discovered!")
 
@@ -35,7 +36,8 @@ Editorial cartoonists had a field day at Cook’s expense.  Here are a few exam
 
 ![Too much for the Baron](http://babryce.com/cooktest/assets/Too-much-for-the-Baron-249x300_4AlG.jpg "Too much for the Baron")
 
-![Well that's over](http://babryce.com/cooktest/assets/Finis-188x300_4AlG.jpg "Finis")
+![Well that's over](http://babryce.com/cooktest/assets/Well-thats-over-299x300_4AlG.jpg "Well that's over")![Finis](http://babryce.com/cooktest/assets/Finis-188x300_4AlG.jpg "Finis")
 
 In all of the outcry, only Cook’s voice was not heard.  He had vanished completely, and no one seemed to know his whereabouts, or would for nearly another whole year.
 
+]

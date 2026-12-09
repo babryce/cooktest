@@ -2,8 +2,9 @@
 title: "The Cook-Peary Files: October 15, 1902: A Ziegler-Cook Expedition?"
 category: General
 ---
+[
 
-*![Mrs. Peary 1902A](http://babryce.com/cooktest/assets/Mrs.-Peary-1902B-273x300_lewA.jpg "Mrs. Peary 1902B")*
+*![Mrs. Peary 1902A](http://babryce.com/cooktest/assets/Mrs.-Peary-1902A-234x300_lewA.jpg "Mrs. Peary 1902A")![Mrs. Peary 1902B](http://babryce.com/cooktest/assets/Mrs.-Peary-1902B-273x300_lewA.jpg "Mrs. Peary 1902B")*
 
 *This is the 10th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -53,3 +54,4 @@ Peary’s strategy against Dedrick was to portray him as “practically insane,�
 
 *Mrs. Peary’s letter is now in the Peary Family Papers at the National Archives II.*
 
+]

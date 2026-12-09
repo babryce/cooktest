@@ -2,6 +2,7 @@
 title: "The John W. Goodsell Archive: Part 1 of 3"
 category: General
 ---
+[
 
 ![Dr. John W. Goodsell](http://babryce.com/cooktest/assets/Dr.-John-W.-Goodsell-207x300_omLw.jpg "Dr. John W. Goodsell")
 
@@ -35,3 +36,4 @@ As for the first, on one of the preliminary pages was an advertisement offering 
 
 In my next two blog posts I will give an analysis of what this publication contains, the good, the bad and the ugly, but—spoiler alert—for those with $140 to spare, I’d say save your money.
 
+]

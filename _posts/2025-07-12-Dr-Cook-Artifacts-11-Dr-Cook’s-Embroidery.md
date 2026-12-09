@@ -2,6 +2,7 @@
 title: "Dr. Cook Artifacts 11: Dr. Cook’s Embroidery"
 category: General
 ---
+[
 
 ![In jail](http://babryce.com/cooktest/assets/In-jail_62j0.jpg "In jail")
 
@@ -9,7 +10,7 @@ After his conviction for using the US Mails to defraud in 1923, Dr. Cook spent 1
 
 When his ex-wife visited him, as she did almost daily, Cook asked for her to bring him multi-colored thread. Cook turned out many pieces of embroidery during his confinement to pass the time, mostly tablecloths and table runners. And he continued his embroidery work after he arrived at Leavenworth penitentiary to start serving his 14-year sentence.
 
-A few of his works of embroidery were among objects donated by his granddaughter’s will to the Sullivan County Historical Society in Hurleyville, NY., which maintains a room devoted to Dr. Cook. They can be seen in the following snapshots:![FAC tableclothjpg](http://babryce.com/cooktest/assets/FAC-Cookwhite-gold-table-runner-1024x985_62j0.jpg "FAC Cookwhite gold table runner")
+A few of his works of embroidery were among objects donated by his granddaughter’s will to the Sullivan County Historical Society in Hurleyville, NY., which maintains a room devoted to Dr. Cook. They can be seen in the following snapshots:![FAC tableclothjpg](http://babryce.com/cooktest/assets/FAC-tableclothjpg2-1024x682_62j0.jpg "FAC tableclothjpg")![FAC Cookwhite gold table runner](http://babryce.com/cooktest/assets/FAC-Cookwhite-gold-table-runner-1024x985_62j0.jpg "FAC Cookwhite gold table runner")
 
 ![Detail of FAC runner](http://babryce.com/cooktest/assets/Detail-of-FAC-runner-1024x505_62j0.jpg "Detail of FAC runner")**Cook signed his pieces with a small “FAC” monogram, seen here at the bottom of th**e **central panel.**
 
@@ -25,3 +26,4 @@ Today, Dr. Cook’s table runner is on display in Amundsen’s house, Uranienbor
 
 The snapshots are courtesy of Carol Smith. These items are currently not on display.
 
+]

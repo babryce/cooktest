@@ -2,6 +2,7 @@
 title: "The Cook-Peary Files: June 28, 1937: Franke recounts “The Gumdrop Story”"
 category: General
 ---
+[
 
 ![bradley](http://babryce.com/cooktest/assets/bradley-233x300_omLw.jpg "bradley")
 
@@ -19,3 +20,4 @@ After Cook’s After Cook’s downfall, some recalled the story and used it to r
 
 As for Dr. Cook, he denied he had any gumdrops along on the trip.  He said that the only prepackaged sweets he took with him were boxes of Nabisco Wafers, which in those days were a plain shortbread cookie similar to those marketed today under the trade name of Lorna Doone.
 
+]

@@ -2,6 +2,7 @@
 title: "The Cook-Peary Files: October 17, 1909: ONE NIGHT ONLY!  Matt Henson at the Hippodrome"
 category: General
 ---
+[
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -47,3 +48,4 @@ Peary was outraged, and assured General Thomas Hubbard, President of the Peary A
 
 **All of the quoted correspondence, including the one published here for the first time, can be found among the Peary Family Collection, Record group XP, at NARA II.**
 
+]

@@ -2,6 +2,7 @@
 title: "Polar Controversy Literature Part 1: 1910: The North Pole"
 category: General
 ---
+[
 
 *This is the first in an occasional series that will examine the published literature in book form relevant to the details of the Polar Controversy. These books will be discussed in the order they were published. The first is Peary’s personal narrative of his alleged “discovery of the North Pole,” a claim now almost entirely discounted as a fraud.*
 
@@ -33,11 +34,12 @@ There were two editions in England as well, the ordinary edition, which could be
 
 ![North Pole UK deluxe](http://babryce.com/cooktest/assets/North-Pole-UK-deluxe-703x1024_62j0.jpg "North Pole UK deluxe")
 
-The book was translated in to several languages, French, German, Italian, Swedish, Flemish, and Czech among them.![8755](http://babryce.com/cooktest/assets/Czech-peary-2-624x1024_62j0.jpg "Czech peary 2")
+The book was translated in to several languages, French, German, Italian, Swedish, Flemish, and Czech among them.![8755](http://babryce.com/cooktest/assets/French-Peary-2-811x1024_62j0.jpg "8755")![Czech peary 2](http://babryce.com/cooktest/assets/Czech-peary-2-624x1024_62j0.jpg "Czech peary 2")
 
-![German north pole](http://babryce.com/cooktest/assets/Peary-swedish-1024x700_62j0.jpg "Peary swedish")
+![German north pole](http://babryce.com/cooktest/assets/German-north-pole-705x1024_62j0.jpg "German north pole")![Peary swedish](http://babryce.com/cooktest/assets/Peary-swedish-1024x700_62j0.jpg "Peary swedish")
 
 ![North Pole Cooper Square](http://babryce.com/cooktest/assets/North-Pole-Cooper-Square_62j0.jpg "North Pole Cooper Square")
 
 For a more detailed account of how the book was written, see the new introduction to the Cooper Square Press facsimile edition, 2001.
 
+]

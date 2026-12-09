@@ -2,6 +2,7 @@
 title: "Dr. Cook artifacts 10: The Royal Copenhagen porcelains"
 category: General
 ---
+[
 
 On September 4, 1909 Dr. Cook landed in Copenhagen to the adulation of the masses assembled along the shore of the Danish capital’s harbor to greet the explorer as he disembarked from the *Hans Egede.*
 
@@ -19,7 +20,7 @@ and in the evening Cook was the guest of honor at the royal palace, Charlottenlu
 
 As a parting gift and souvenir of his visit, King Frederick presented him with two ceramics from the royal porcelain factory, Royal Copenhagen. One was a huge vase in the shape of two polar bears, the other a large figurine of a musk oxen.
 
-![Polar bear vase](http://babryce.com/cooktest/assets/Musk-ox-statue-2_-4zE.jpg "Musk ox statue 2")**
+![Polar bear vase](http://babryce.com/cooktest/assets/Polar-bear-vase_-4zE.jpg "Polar bear vase")**![Musk ox statue](http://babryce.com/cooktest/assets/Musk-ox-statue_-4zE.JPG "Musk ox statue")![Musk ox statue 2](http://babryce.com/cooktest/assets/Musk-ox-statue-2_-4zE.jpg "Musk ox statue 2")**
 
 Here is a photo of Dr. Cook in which can be seen the vase in the background.
 
@@ -38,3 +39,4 @@ It was given by the will of Dr. Cook’s granddaughter, Janet Vetter. It is not 
 
 **The photo of the Dr. Cook’s polar bear vase is courtesy of the late Bette Hutchinson; the photo of the musk ox is courtesy of Carol Smith.**
 
+]

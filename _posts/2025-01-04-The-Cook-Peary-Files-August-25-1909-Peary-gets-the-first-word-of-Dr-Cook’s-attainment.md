@@ -2,6 +2,7 @@
 title: "The Cook-Peary Files: August 25, 1909: Peary gets the first word of Dr. Cook’s attainment"
 category: General
 ---
+[
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -33,3 +34,4 @@ The Henson interview is cited by Andrew Freeman in *The Case for Doctor Cook*, 
 
 **The copy of Adams’ letter is among the Peary Family Papers, Record Group XP, at NARA II, College Park, MD.**
 
+]

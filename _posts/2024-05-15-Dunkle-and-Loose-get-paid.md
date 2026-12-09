@@ -2,6 +2,7 @@
 title: "Dunkle and Loose get paid"
 category: General
 ---
+[
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -49,3 +50,4 @@ All along, Dunkle and Loose might have intended to play both sides of the street
 
 **The documents shown here can be found at the New York Public Library in the New York Times Company Records / Adolph S. Ochs Papers, Box 77, Folder 3. Darrell Hartman’s book, *Battle of Ink and Ice*, is published by Viking.**
 
+]

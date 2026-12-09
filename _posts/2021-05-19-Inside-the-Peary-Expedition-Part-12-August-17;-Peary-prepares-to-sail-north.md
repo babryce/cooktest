@@ -2,12 +2,13 @@
 title: "Inside the Peary Expedition: Part 12: August 17; Peary prepares to sail north"
 category: General
 ---
+[
 
 After a walrus hunt to provide the Inuit with meat lost by his taking some of the best hunters north with him, Peary prepared to sail. He put the Bos’n, John Murphy in charge of Cook’s box house at Annoatok, to live there and guard the supplies Cook had brought against pilfering by the natives. To keep him company and keep the log, as Murphy was perfectly illiterate, he assigned Billy Pritchard, the *Roosevelt*’s cabin boy to stay with him. Peary wrote out a set of detailed instructions for Pritchard to read to Murphy to remind him of how he was to spend his time.
 
 The instructions he left are long and tedious, so no transcription is provided here. Ross Marvin’s handwritten copy of the instructions, signed by Peary, is generally legible, so the interested reader can read them from the original, dated at Etah, August 17, 1908, which is reproduced below and is now at NARA II.![August 17 instructions 1](http://babryce.com/cooktest/assets/August-17-instructions-1-800x1023_OKYx.jpg "August 17 instructions 1")
 
-![Instructions 2](http://babryce.com/cooktest/assets/Instructions-6-1024x692_OKYx.jpg "Instructions 6")
+![Instructions 2](http://babryce.com/cooktest/assets/Instructions-22-824x1024_OKYx.jpg "Instructions 2")![Instructions 3](http://babryce.com/cooktest/assets/Instructions-3-800x1023_OKYx.jpg "Instructions 3")![Instructions 4](http://babryce.com/cooktest/assets/Instructions-4-789x1024_OKYx.jpg "Instructions 4")![Instructions 5](http://babryce.com/cooktest/assets/Instructions-5-799x1024_OKYx.jpg "Instructions 5")![Instructions 6](http://babryce.com/cooktest/assets/Instructions-6-1024x692_OKYx.jpg "Instructions 6")
 
 Although he declared in the opening paragraph that he was leaving the men “in charge of the station here for the relief of Dr. Cook,” Peary wrote to his wife what his true intentions actually were:
 
@@ -52,3 +53,4 @@ As for Rudolph Franke, he watched as what only could be the skins he and Cook ha
 
 2. These were all paying “guests” aboard the *Roosevelt.* Each had paid Peary $500 ($12,500 in today’s buying power) for the privilege of accompanying him to Greenland. All returned with the *Erik* except for Harry Whitney, who spent the winter at Dr. Cook’s box house at Annoatok and witnessed his return there in April of 1909.
 
+]

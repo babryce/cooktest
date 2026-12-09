@@ -2,12 +2,13 @@
 title: "The Cook-Peary files: October 15, 1909: The Parker-Browne testimony, part 2"
 category: General
 ---
+[
 
 *This is the 8th in a series examining significant unpublished documents related to the Polar Controversy.*
 
 The lecture Parker refers to took place on December 7, 1906. Cook’s claimed success in Alaska led to his election as the second president of the Explorers Club later that year.  Parker makes much of Cook having a silk flag. This seems trivial, after all, his explanation isn’t implausible, or perhaps he took it along, “just in case.”
 
-![Explorers Club 4](http://babryce.com/cooktest/assets/Explorers-Club-9A-1024x423_lewA.jpg "Explorers Club 9A")
+![Explorers Club 4](http://babryce.com/cooktest/assets/Explorers-Club-4-694x1024_lewA.jpg "Explorers Club 4")![Explorers Club 5](http://babryce.com/cooktest/assets/Explorers-Club-5-720x1024_lewA.jpg "Explorers Club 5")![Explorers Club 6](http://babryce.com/cooktest/assets/Explorers-Club-6-654x1023_lewA.jpg "Explorers Club 6")![Explorers Club 7](http://babryce.com/cooktest/assets/Explorers-Club-7-751x1024_lewA.jpg "Explorers Club 7")![Explorers Club 8](http://babryce.com/cooktest/assets/Explorers-Club-8-726x1024_lewA.jpg "Explorers Club 8")![Explorers Club 9A](http://babryce.com/cooktest/assets/Explorers-Club-9A-1024x423_lewA.jpg "Explorers Club 9A")
 
 Things to note in this section:
 
@@ -21,3 +22,4 @@ Things to note in this section:
 
 At the end of his testimony, Belmore Browne makes an opening statement. This will be the subject of the next post.
 
+]

@@ -2,6 +2,7 @@
 title: "How the Conquering Hero came"
 category: General
 ---
+[
 
 On September 21, 1909, Dr. Frederick Albert Cook arrived in the United Sates from Europe aboard the *Oscar II*. The liner had lain off Fire Island since three in the afternoon the day before so as not to upset the welcome plans for the Discoverer of the North Pole. She dressed in flags and proceeded to quarantine at midnight and at dawn was surrounded by boats of the press and well wishers.
 
@@ -39,3 +40,4 @@ Throughout it all, the object of all this adulation, as the *New York World* rep
 
 “Not even when the melodramatic features of the welcome that was prepared for him gripped the nerves of spectators and brought unbidden tears to manly eyes did Dr. Cook appear to be touched. The crowds roared and stamped, whistles blew and horns honked, and several times the doctor was almost swept off his feet, but he showed no sign of great joy or pride. Behind his dancing blue eyes of shallow depth there lies either wonder power of self-control or an innate insensibility to the ordinary emotions.”
 
+]

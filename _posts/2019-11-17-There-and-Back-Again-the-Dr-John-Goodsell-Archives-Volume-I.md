@@ -2,6 +2,7 @@
 title: "There and Back Again: the Dr. John Goodsell Archives: Volume I"
 category: General
 ---
+[
 
 *![Goodsell Archive](http://babryce.com/cooktest/assets/Goodsell-Archive-247x300_omLw.jpg "Goodsell Archive")*
 
@@ -41,3 +42,4 @@ The volume concludes with an index, which at first glance looks like the best th
 
 The next post will review the second volume and sum up the work’s overall value.
 
+]

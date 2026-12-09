@@ -2,6 +2,7 @@
 title: "Inside the Peary Expedition: Part 2: The Expedition arrives at Sydney, July 14, 1908"
 category: General
 ---
+[
 
 ![Sydney](http://babryce.com/cooktest/assets/Sydney_8p6-.jpg "Sydney")
 
@@ -13,7 +14,7 @@ Peary’s chief assistant on the 1908 expedition was Ross Marvin, who taught Civ
 
 The letter head is of the Sydney Hotel, C.B., which stands for Cape Breton. Even though part of Nova Scotia since 1820, the island was always referred to this way during Peary’s time, when it had not been joined to the mainland by a causeway.
 
-![July 23 1](http://babryce.com/cooktest/assets/July-23-3-735x1024_8p6-.jpg "July 23 3")
+![July 23 1](http://babryce.com/cooktest/assets/July-23-1-644x1024_8p6-.jpg "July 23 1")![July 23 2](http://babryce.com/cooktest/assets/July-23-2-663x1024_8p6-.jpg "July 23 2")![July 23 3](http://babryce.com/cooktest/assets/July-23-3-735x1024_8p6-.jpg "July 23 3")
 
 Sunday, July 23, 1908\*
 
@@ -104,3 +105,4 @@ Ross Marvin
 
 *Copies of Marvin’s handwritten letters were given to the author by Silas H. Ayer III, who was the grandson of Louis Bement. They have never before been reproduced in whole. The copy of this letter is cut off on the right margin. The incomplete or missing words have been supplied by the author.*
 
+]

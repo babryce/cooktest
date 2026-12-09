@@ -2,6 +2,7 @@
 title: "The Cook-Peary Files: 1936: Elsa Barker refutes Lillian Kiel’s Congressional testimony"
 category: General
 ---
+[
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -29,9 +30,10 @@ In 1936, Elsa Barker wrote up her recollections of her dealings with Peary in re
 
 ![Barker 1](http://babryce.com/cooktest/assets/Barker-1-771x1024_62j0.jpg "Barker 1")
 
-![Barker 2](http://babryce.com/cooktest/assets/Barker-4-1024x568_62j0.jpg "Barker 4")Barker describes choosing Kiel to take her dictation because of her “quiet personality” and “her accuracy.” She may have not realized that Kiel avoided speaking because of severe speech impediment caused by a cleft pallet. Kiel went on to later elaborate on her testimony before Congress in a long unpublished article titled “The Faked ‘Confession’; or How a Magazine Made History,” written in 1916. In it she confirms Baker’s estimate of her by accurately quoting from several letters dictated to Peary by Barker now in NARA II.
+![Barker 2](http://babryce.com/cooktest/assets/Barker-21-771x1024_62j0.jpg "Barker 2")![Barker 3](http://babryce.com/cooktest/assets/Barker-3-784x1024_62j0.jpg "Barker 3")![Barker 4](http://babryce.com/cooktest/assets/Barker-4-1024x568_62j0.jpg "Barker 4")Barker describes choosing Kiel to take her dictation because of her “quiet personality” and “her accuracy.” She may have not realized that Kiel avoided speaking because of severe speech impediment caused by a cleft pallet. Kiel went on to later elaborate on her testimony before Congress in a long unpublished article titled “The Faked ‘Confession’; or How a Magazine Made History,” written in 1916. In it she confirms Baker’s estimate of her by accurately quoting from several letters dictated to Peary by Barker now in NARA II.
 
 **Barker’s statement can be found in Record Group XP at NARA II, College Park, MD.**
 
 **Kiel’s long article is now in the Frederick Cook Papers at the Library of Congress.**
 
+]

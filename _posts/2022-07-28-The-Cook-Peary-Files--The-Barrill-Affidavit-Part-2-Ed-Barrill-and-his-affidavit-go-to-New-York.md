@@ -2,12 +2,13 @@
 title: "The Cook-Peary Files:  The Barrill Affidavit Part 2: Ed Barrill and his affidavit go to New York"
 category: General
 ---
+[
 
 This is the 19th in a series examining significant unpublished documents related to the Polar Controversy.
 
 On October 5, after he had taken affidavits from four others bedsides Barrill, Ashton wrote to General Hubbard, misdating his letter by a month as September 5.
 
-![October 5 letter 1](http://babryce.com/cooktest/assets/October-5-letter-2_6uWI.jpg "October 5 letter 2")
+![October 5 letter 1](http://babryce.com/cooktest/assets/October-5-letter-12_6uWI.jpg "October 5 letter 1")![October 5 letter 2](http://babryce.com/cooktest/assets/October-5-letter-2_6uWI.jpg "October 5 letter 2")
 
 Ashton had proposed to General Hubbard that Walter Miller bring the affidavits he had obtained to New York, but Hubbard insisted Ashton, himself, bring them. It would take a few more days to wind up the business, Ashton thought, and wired Hubbard on October 6 that he would be leaving on the Burlington Northern’s *Lake shore Century*, Friday, October 8.
 
@@ -41,3 +42,4 @@ Many of the *Globe’*s readers and other neutral parties remained unconvinced t
 
 *Ashton’s misdated letter and telegram are in the National Archives II, College Park, MD*
 
+]
