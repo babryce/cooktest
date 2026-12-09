@@ -2,7 +2,7 @@
 title: "Dr. Cook Artifacts 11: Dr. Cook’s Embroidery"
 category: General
 ---
-[
+
 
 ![In jail](http://babryce.com/cooktest/assets/In-jail_62j0.jpg "In jail")
 
@@ -25,5 +25,3 @@ Today, Dr. Cook’s table runner is on display in Amundsen’s house, Uranienbor
 ![cartoon](http://babryce.com/cooktest/assets/cartoon2_62j0.jpg "cartoon")
 
 The snapshots are courtesy of Carol Smith. These items are currently not on display.
-
-]

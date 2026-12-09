@@ -2,7 +2,7 @@
 title: "Polar Controversy Literature Part 8: 1915: Did Commander Peary “Achieve” the North Pole?"
 category: General
 ---
-[
+
 
 ![Johnson 1](http://babryce.com/cooktest/assets/Johnson-11_hzBa.jpg "Johnson 1")
 
@@ -25,5 +25,3 @@ In his conclusion, Johnson summarizes these contradictions and inconsistencies a
 Johnson illustrated this with a table which compared the total nautical miles covered per day of each of his support parties, and while the best any of them did was an average of 15 ½ miles per day, Peary’s average was more than double that, at 33.6 miles. He found Peary’s speed astounding, and pointed out that had Peary not taken two days of rest after reaching land again at Cape Columbia on April 27, 1909, on his return from “the Pole,” he would have overtaken Bartlett before he arrived at Peary’s ship, even though Bartlett had an alleged 133 nautical mile head start on him when the two parted on April 1. That meant that Peary was able to travel 266 miles more than Bartlett in the same amount of time (not to mention the 78 nmi, Peary claims to have traveled during the two days he was at his polar camp), a feat Johnson considered “physically impossible.”
 
 In closing, Johnson expressed his regrets that “It is extremely unfortunate for Commander Peary’s own reputation, that his own accounts of his ‘dash for the Pole’ are not more accurate and convincing. Every American citizen who rejoices in the glory of his own county, would be glad to *know* that Peary had reached the North Pole, but there are some, as least, who cannot accept the Commander’s unconfirmed testimony, filled as it is with contractions, as conclusively establishing his claim.”
-
-]

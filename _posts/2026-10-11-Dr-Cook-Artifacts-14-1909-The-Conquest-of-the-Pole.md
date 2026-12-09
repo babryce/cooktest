@@ -2,7 +2,7 @@
 title: "Dr. Cook Artifacts 14: 1909: “The Conquest of the Pole”"
 category: General
 ---
-[
+
 
 This entry could have been first in our ongoing survey of the literature of the Polar Controversy, but because we are not surveying the vast periodical literature of the Polar Controversy, but only books, it appears here.
 
@@ -71,5 +71,3 @@ In the eleventh installment Dr. Cook told of the final struggle and the discover
 ![installment 12](http://babryce.com/cooktest/assets/installment-12-732x1024_hzBa.jpg "installment 12")
 
 In the twelfth installment Dr. Cook told of his journey back to land, his overwintering on Devon Island and his journey back to Annoatok, where he met Harry Whitney and then went on to the Danish settlements in the south.
-
-]

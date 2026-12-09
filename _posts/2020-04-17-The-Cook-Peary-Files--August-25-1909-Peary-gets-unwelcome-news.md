@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files:  August 25, 1909: Peary gets unwelcome news"
 category: General
 ---
-[
+
 
 *This is the 1**6**th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -17,5 +17,3 @@ Although Peary already had the news from Inuit along the coast, and had in fact 
 An interesting feature of Adams’s letter is the fact that he gives the date Cook said he attained the North Pole as April 22, 1908. When Cook reached Denmark, he claimed his attainment was a day earlier. And all of the earliest accounts, including those in his own hand, also claim the later date. A discussion of this discrepancy is just one of the topics discussed and analyzed in the author’s second book on The Polar Controversy, *The Lost Polar Notebook of Dr. Frederic**k* *A. Cook*. The book is obtainable on eBay or Amazon.com.
 
 *This typed copy of Adams’s letter is among the Peary Family Papers, RG 401, at National Archives II in College Park, MD. The shadowy printing visible here and there on the copy is from a carbon copy of one of the letters Cook left at his winter base before his journey toward the pole, and is unrelated to the text of the Captain’s letter.*
-
-]

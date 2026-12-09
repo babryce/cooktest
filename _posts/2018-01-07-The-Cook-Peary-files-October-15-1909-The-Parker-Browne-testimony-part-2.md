@@ -2,7 +2,7 @@
 title: "The Cook-Peary files: October 15, 1909: The Parker-Browne testimony, part 2"
 category: General
 ---
-[
+
 
 *This is the 8th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -21,5 +21,3 @@ Things to note in this section:
 * The discussion concerning a “South Ridge” is confusing. Cook’s climbing directions don’t mention such a ridge in his published account, *To the Top of the Continent*, though they are vague, indeed, and have led many to conclude that they are impossible to reconcile with actual terrain, though others believe they are.
 
 At the end of his testimony, Belmore Browne makes an opening statement. This will be the subject of the next post.
-
-]

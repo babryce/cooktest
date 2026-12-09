@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files:  The Barrill Affidavit Part 2: Ed Barrill and his affidavit go to New York"
 category: General
 ---
-[
+
 
 This is the 19th in a series examining significant unpublished documents related to the Polar Controversy.
 
@@ -41,5 +41,3 @@ But in an interview published in the *New York Times*, General Hubbard elaborate
 Many of the *Globe’*s readers and other neutral parties remained unconvinced that this was so, however, pointing out that in his affidavit Barrill openly admitted he had been willing to conspire to support a lie concocted by Cook by assenting to it himself. As a result, the immediate impact of Hubbard’s large cash outlay, an amount equivalent to $150,000 today, was far smaller than he and Ashton expected.
 
 *Ashton’s misdated letter and telegram are in the National Archives II, College Park, MD*
-
-]

@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: The Barrill Affidavit Part 3: The “chunk of the Pole” letter"
 category: General
 ---
-[
+
 
 *This is the 20th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -71,5 +71,3 @@ This must be the letter in question, since it fits in by place and by date with 
 After reading this letter, in a letter dated November 20, Ashton told Hubbard that “I do not see  much to it,” and that “I have Barrill still searching for that lost paper.”   The letter was never published and, apparently, no other letter was ever recovered by the Barrills.
 
 **The affidavits and Cook’s letter are in NARA II, College Park, MD.**
-
-]

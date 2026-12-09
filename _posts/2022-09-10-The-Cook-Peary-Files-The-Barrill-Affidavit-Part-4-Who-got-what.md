@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: The Barrill Affidavit, Part 4: Who got what?"
 category: General
 ---
-[
+
 
 *This is the 21st in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -58,5 +58,3 @@ It’s probably accurate then, based on the witness, that Barrill actually recei
 However, it’s curious that it says it is a “copy” and is on the stationary of the Chittendon Hotel in Columbus, OH, when it is said to have been written at the Savoy in Missoula. For Printz’s part, he denied ever having written such a letter. Because he ended up signing an affidavit for Ashton, we can assume he got nothing from Cook’s side.
 
 **The Anderson and Wack letters were in the collection of the Frederick A. Cook Society, presumably now at Ohio State. The undated letter from Cook to Barrill enclosing $200 and the Ashton letter are at NARA II. Weed’s copy of My Attainment of the Pole is the possession of the author.**
-
-]

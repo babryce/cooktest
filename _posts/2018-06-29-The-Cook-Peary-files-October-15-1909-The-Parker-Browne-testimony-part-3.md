@@ -2,7 +2,7 @@
 title: "The Cook-Peary files: October 15, 1909: The Parker-Browne testimony, part 3"
 category: General
 ---
-[
+
 
 *This is the 9th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -37,5 +37,3 @@ There is considerable evidence by eyewitnesses, one a business partner of Barril
 The height of Mt. McKinley as determined by Russell Porter’s triangulations was almost identical the the height Cook published in his book. They were only off by a few feet of the actual height.
 
 Cook’s lawyer’s name was H. Wellington Wack, not “Watch.” He did indeed go to the wrong place and so did not put in an appearance that day. Wack appeared with Cook at the club’s rooms at 11 AM on October 17, 1909, instead. Cook did not testify in detail before the committee at this time, pleading that he had no access to his diary of he 1906 expedition since 1908 and wasn’t even sure where it was. He asked for a delay to take care of his commitments for a lecture tour of the Western states and to put his records and photos in order before giving testimony to the committee. The committee agreed to grant him this respite, but he never fulfilled his agreement to lay the records before the committee, including his original diary and negatives of his Alaska photographs. Cook was dropped from the membership of the Explorers Club in December 1909, some said for his false claim of having climbed Mt. McKinley, others that he was dropped merely for “non-payment of dues.”
-
-]

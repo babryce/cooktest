@@ -2,7 +2,7 @@
 title: "Inside the Peary Expedition: Part 11: August 14-15: The Erik prepares to sail"
 category: General
 ---
-[
+
 
 As usual, Dr. Goodsell’s copious diary recorded the latest news on August 14, 1908:
 
@@ -62,5 +62,3 @@ we are very apt to do.
 
 [sincerely yours  
 Ross G. Marvin]
-
-]

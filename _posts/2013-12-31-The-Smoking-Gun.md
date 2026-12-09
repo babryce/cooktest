@@ -2,7 +2,7 @@
 title: "The Smoking Gun"
 category: General
 ---
-[
+
 
 At last the “smoking gun” is found for Cook’s North Pole hoax.
 
@@ -18,5 +18,3 @@ The last thing Cook did before dropping from sight for a year was to submit one 
 The entire affair was an acute embarrassment to Denmark, where Cook had received high honors, including a gold medal and a very rare honorary doctorate from the University. He had even been personally received by the Danish king, who, along with the Danish scientists, were now being depicted as gullible fools in the American press. Although in turning over the notebook Cook had stipulated that no part of it could be copied or published, the Danes made a complete photographic copy of the book and stored it away quietly before returning the original to him in 1911.  
 In 1993, while doing research for his monumental study, Cook & Peary, the Polar Controversy, Resolved, published in 1997, the author recovered the photographic copy of Cook’s notebook, the original of which is now lost, from where it had lain unnoticed for more than 80 years.  
 That notebook is the subject of this study. It provides the “smoking gun” that proves Cook did not reach the North Pole in 1908 in the form of a complete transcription of Cook’s original diary. Its accompanying annotations clearly show why it contains convincing proof that Cook’s claim was a premeditated hoax and that the verdict rendered in Copenhagen in 1909 was correct and fully justified.
-
-]

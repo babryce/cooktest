@@ -2,7 +2,7 @@
 title: "“A Hack job”: An Editorial Review of True North."
 category: General
 ---
-[
+
 
 **How the mighty have fallen**
 
@@ -118,5 +118,3 @@ How this happened is clear to those who actually have an acquaintance with the p
 Another example: On page 245 of Freeman’s book, he quotes a passage from Judge Killits’s sentencing speech to Dr. Cook. He gives as his reference on his page 303 “The excerpts from Killits’ charge are from the court record.” In 1973, Hugh Eames, another copyist, copied Freeman’s quotation into his book, Winner Lose All, and stated as his reference: “Court Record 2273, Fort Worth, Texas.” Eames at least had obtained portions of the transcript of the trial (but not this speech) so he knew the number of the court record. Henderson cites portions of Freeman’s quote from the speech on his page 287 and gives as his reference “U.S. District Court record 2273, Fort Worth, Tex.”
 
 It is possible that the judge’s speech was part of the court record when Freeman was working on his book in the 1930s, but it is no longer part of it today. I went to Fort Worth in November 1991 and spent a week there going through every page of the 12,000-page court record of Cook’s trial now at the Southwest Branch of the National Archives. The judge’s sentencing speech was not in that record. After I returned and made note of Freeman’s and Eames’s citations, I wrote to Margaret Schmidt-Hacker, archivist at the Southwest Branch, asking her to check again for this speech. After she conducted her search, she wrote to me assuring me that this speech was not among the records of the trial or any associated material (see my note 75, p. 1,065 in Cook & Peary). Henderson simply copied it from Eames, who had assumed its presence in the court record that he learned of by reading Freeman, but without seeing it for himself.
-
-]

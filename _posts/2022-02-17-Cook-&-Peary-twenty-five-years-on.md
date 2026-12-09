@@ -2,7 +2,7 @@
 title: "Cook & Peary, twenty-five years on"
 category: General
 ---
-[
+
 
 ![Cook book](http://babryce.com/cooktest/assets/Cook-book-764x1024_OKYx.jpg "Cook book")
 
@@ -33,5 +33,3 @@ After my book was reviewed widely, reference after reference published subsequen
 Even the publication of what was, in effect, a feeble rewrite of Andrew Freeman’s *The Case for Doctor Cook*, that appeared in 2005 under the title *True North*, did nothing to stem the tide of dismissing Cook’s polar claim out of hand, as it had been early on, reversing the trend of a more positive consideration of Cook’s polar attempt in the light of the collapse of Peary’s claim.
 
 However, my subsequent publication of *The Lost Notebook of Dr. Frederick A. Cook* in 2013, which closely analyzed a notebook whose existence had been unknown to scholars before the publication of *Cook & Peary*, finally provided the “Smoking Gun” that skeptics doubted would ever be produced, proving Cook could not possibly have reached the North Pole in 1908. Between the two books, the greatest geographic controversy in history, The Polar Controversy, had finally and truly been resolved.
-
-]

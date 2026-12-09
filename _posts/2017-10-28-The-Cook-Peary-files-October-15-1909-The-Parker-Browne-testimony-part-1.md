@@ -2,7 +2,7 @@
 title: "The Cook-Peary files: October 15, 1909: The Parker-Browne testimony, part 1"
 category: General
 ---
-[
+
 
 *This is the seventh in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -20,5 +20,3 @@ The prospector who accompanied Cook and Barrill part way up the Ruth Glacier was
 
 * Although he said he would not consider “for an instant the possibility of approaching the mountain from the South” on any future attempt, that is exactly what he and Belmore Browne did in 1910, on an expedition funded by General Thomas Hubbard. The main purpose of this expedition was not to climb Mt. McKinley, however, but to prove Cook hadn’t.
 * Although it was “perfectly understood” between himself and Cook that all further attempts “were abandoned for that season,” he was less certain of this later in his testimony.
-
-]

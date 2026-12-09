@@ -2,7 +2,7 @@
 title: "Dr. Cook at the Fram Museum"
 category: General
 ---
-[
+
 
 ![Fram musem](http://babryce.com/cooktest/assets/IMG_01292-300x225_3nNc.jpg "Fram musem")
 
@@ -21,5 +21,3 @@ An example of the tent the two designed together is also on display, one of whic
 ![C&P at the Fram Museum](http://babryce.com/cooktest/assets/IMG_0190-300x225_3nNc.jpg "C&P at the Fram Museum")
 
 The museum also has an excellent bookstore. Cook and Peary, the Polar Controversy, Resolved can still be purchased there.
-
-]

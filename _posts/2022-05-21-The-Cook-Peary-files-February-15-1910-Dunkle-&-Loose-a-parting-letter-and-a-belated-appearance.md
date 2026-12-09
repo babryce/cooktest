@@ -2,7 +2,7 @@
 title: "The Cook-Peary files: February 15, 1910: Dunkle & Loose: a parting letter and a belated appearance"
 category: General
 ---
-[
+
 
 This is the 17th in a series examining significant unpublished documents related to the Polar Controversy.
 
@@ -31,5 +31,3 @@ Not only are the exact origins of the Dunkle-Loose affidavits shrouded in myster
 The origins of the picture can be surmised from the back of the photo, which bears this penciled inscription: “Capt. Loose and Dunkle who revealed Dr. Cook’s effort to have them prepare a ‘log’ for him.” The photo is backstamped “Nov. 16, 1910,” or nearly a year after the *New York Times* story broke. Apparently, it came from the morgue of the *Cleveland Press*, indicated by another backstamp, which reads: “N.E.A. Reference Department, Press bldg, Cleveland.” N.E.A. stands for the Newspaper Enterprise Association, a syndication service started in 1902 that supplied comics and pictorial matter to hundreds of newspapers nationwide. It is the only such syndication service still in business.
 
 *The Loose letter is in the Peary Family Papers at NARA II, College Park, Md.  The photo of Dunkle and Loose is the possession of the author.*
-
-]

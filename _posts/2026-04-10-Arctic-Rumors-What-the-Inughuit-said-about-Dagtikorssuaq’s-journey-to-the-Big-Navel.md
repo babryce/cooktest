@@ -2,7 +2,7 @@
 title: "Arctic Rumors: What the Inughuit said about Dagtikorssuaq’s journey to the Big Navel"
 category: General
 ---
-[
+
 
 ![Rumors 1](http://babryce.com/cooktest/assets/Rumors-1-683x1023_hzBa.jpg "Rumors 1")
 
@@ -27,5 +27,3 @@ Among aficionados of the Polar Controversy, perhaps no single aspect has raised 
 It also examines the events that give background and context to the publication of Peary’s “proof” against Cook’s claim to have beaten him the North Pole. Every eyewitness, and anyone with hearsay evidence has his say. And the stories handed down by the Inughuit as folk memory are also examined.
 
 Finally, any other available evidence, documentary, physical or circumstantial, is considered to come to some conclusion about where Dr. Cook, who the Inuhugit called Dagtikorssuaq (”the Great Doctor”), went and did during the year he was alone in the Arctic but for his two Inughuit companions, Etukishuk and Ahwelah.
-
-]

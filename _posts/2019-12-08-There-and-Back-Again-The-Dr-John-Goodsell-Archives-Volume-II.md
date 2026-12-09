@@ -2,7 +2,7 @@
 title: "There and Back Again: The Dr. John Goodsell Archives Volume II"
 category: General
 ---
-[
+
 
 *This is the third of three posts covering There and Back Again; The Dr. John Goodsell Archives issued by the Mercer County Historical Society. For preliminary remarks, see the first published post.*
 
@@ -52,5 +52,3 @@ The same errant Glossary and incomplete and inaccurate Index described in the la
 The biggest disappointment, in a myriad of disappointments in this work, is that it does not include either a transcript or a facsimile of the original 600+ page manuscript of *On Polar Trails.* That would have been a far greater service to polar scholars than anything else, save, perhaps a facsimile reproduction of Goodsell’s original handwritten diary. We get to see exactly one page of it, the title page, in facsimile. In this day and age of simple means to publish books at a very low cost, such as Amazon’s Kindle Direct Publishing platform, the MCHS could scan the manuscript and publish it with scholarly introductory remarks and annotations at a very modest cost. Such a publication would be far more useful than anything in these two large, expensive, hardbound volumes.
 
 Sad to say, for all the evident time and good intentions spent on this project, *The Dr. John Goodsell Archives* is largely worthless. Most of what it contains is available elsewhere. Confidence in the accuracy of the transcriptions it contains is compromised by the blatant mistakes, lacunae, inaccuracies, and the nearly complete lack of competent professional editing the original materials have received. Any serious polar scholar could only quote from it with cautionary notes to his reader. Despite its existence, anyone seriously interested in an accurate reading of Goodsell’s materials will still have to journey to Mercer County to access the originals in person.
-
-]

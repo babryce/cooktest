@@ -2,7 +2,7 @@
 title: "Polar Controversy Literature: Part 6 1912-13: New Editions of My Attainment of the Pole"
 category: General
 ---
-[
+
 
 No legitimate publisher would touch Cook’s narrative in book form in 1911, so he formed his own “Polar Publishing Company” to issue and promote it and manage the lectures he planned to give after its publication.
 
@@ -43,5 +43,3 @@ Rost, added by his wife, were very effective in their work for Cook. They author
 But by 1916, Rost had fallen out with Cook over unpaid back wages. Rost got even on September 4, 1916, when Helgesen announced that he would place in the *Congressional Record* still more remarks on the North Pole question, but this time the subject would not be Peary’s credibility; it would be Cook’s.
 
 One of the most significant parts of Rost’s analysis had to do with Cook’s errors in astronomical observations. He called attention to suspicious revisions made between the first edition and subsequent editions that could not be explained away as typographic errors. The revisions as presented in the third edition gave the same, reacquired results as those in the first while neatly correcting a fatal internal mathematical error the originals contained that brought into question the observer’s basic competence with navigational instruments. Rost deduced from this that Cook had intentionally adjusted the observations to correct this fatal error: “If Dr. Cook was as clever in making observations as in correcting thee errors after they were brought to his attention, he would be able to more convincingly demonstrate that he really knew anything about his geographical position during the various stage of his so-called ‘polar journey’ as his observation prove that he was either deplorably ignorant or inexcusably careless in asking his observation, we can place no more reliance upon them than we can upon Peary’s.”
-
-]

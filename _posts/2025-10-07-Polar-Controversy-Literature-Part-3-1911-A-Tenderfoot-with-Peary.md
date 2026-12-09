@@ -2,7 +2,7 @@
 title: "Polar Controversy Literature Part 3: 1911: A Tenderfoot with Peary"
 category: General
 ---
-[
+
 
 *This is the third in an occasional series that will examine the published literature in book form relevant to the details of the Polar Controversy. These books will be discussed in the order they were published.*
 
@@ -31,5 +31,3 @@ By the breezy narrative contained in *A Tenderfoot with Peary*, Borup became the
 ![Souvenier edition](http://babryce.com/cooktest/assets/Souvenier-edition_62j0.jpg "Souvenier edition")
 
 Borup’s book also exists in a “souvenir edition” prepared by Stokes for the 11th annual dinner of the American Bookseller’s Association held at the hotel Astor on May 11, 1911.
-
-]

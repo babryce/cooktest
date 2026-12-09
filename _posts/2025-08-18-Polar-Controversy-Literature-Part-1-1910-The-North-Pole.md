@@ -2,7 +2,7 @@
 title: "Polar Controversy Literature Part 1: 1910: The North Pole"
 category: General
 ---
-[
+
 
 *This is the first in an occasional series that will examine the published literature in book form relevant to the details of the Polar Controversy. These books will be discussed in the order they were published. The first is Peary’s personal narrative of his alleged “discovery of the North Pole,” a claim now almost entirely discounted as a fraud.*
 
@@ -41,5 +41,3 @@ The book was translated in to several languages, French, German, Italian, Swedis
 ![North Pole Cooper Square](http://babryce.com/cooktest/assets/North-Pole-Cooper-Square_62j0.jpg "North Pole Cooper Square")
 
 For a more detailed account of how the book was written, see the new introduction to the Cooper Square Press facsimile edition, 2001.
-
-]

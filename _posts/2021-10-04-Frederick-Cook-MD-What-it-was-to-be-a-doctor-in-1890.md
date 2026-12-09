@@ -2,7 +2,7 @@
 title: "Frederick Cook, M.D.: What it was to be a doctor in 1890"
 category: General
 ---
-[
+
 
 ![Cook_nel_1909](http://babryce.com/cooktest/assets/Cook_nel_1909_OKYx.jpg "Cook_nel_1909")
 
@@ -49,5 +49,3 @@ Only with all this in mind, can we have a truer picture of Cook’s actual statu
 This survey of the state of medicine in Cook’s time is largely based on the article “What it was like to be sick in 1884,” by Charles E. Rosenberg, that appeared in *American Heritage*, volume 35, number 6, published in 1984.
 
 The quotation from Cook’s medical instructions to Peary can be found among the records of Peary’s first Greenland Expedition of 1891-92, which are part of the Peary Family Collection housed at the National Archives and Records Administration II, College Park, MD.
-
-]

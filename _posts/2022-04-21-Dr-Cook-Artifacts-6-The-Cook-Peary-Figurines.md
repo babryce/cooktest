@@ -2,7 +2,7 @@
 title: "Dr. Cook Artifacts 6: The Cook-Peary Figurines"
 category: General
 ---
-[
+
 
 Happy 113th Anniversary of Dr. Cook’s non-arrival at the North Pole.
 
@@ -51,5 +51,3 @@ The faces are less true to the explorers actual features than the previous piece
 ![pole5](http://babryce.com/cooktest/assets/pole5_6uWI.jpg "pole5")
 
 Again, Cook looks confident, while Peary looks dismayed. Although born in New York, Cook was a pure German, the son of two recent immigrants, so naturally he would be favored in Germany over Peary.
-
-]

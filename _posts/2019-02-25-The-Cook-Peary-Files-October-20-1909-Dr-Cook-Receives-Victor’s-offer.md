@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: October 20, 1909: Dr. Cook Receives Victor’s offer"
 category: General
 ---
-[
+
 
 *This is the 12th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -23,5 +23,3 @@ The ad referred to in the letter can also be seen in the artifacts section.
 The record was not on sale for long, less than two months. Dr. Cook’s failure to win approval of his North Pole claim from the University of Copenhagen pretty much quashed all sales, and it was allowed to drop from Victor’s catalogue without being repressed.
 
 *The letter can be found among the papers of Frederick A. Cook now held at the Library of Congress.*
-
-]

@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: General Hubbard’s Munificence: Special Investigation #2140/#5039"
 category: General
 ---
-[
+
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -41,5 +41,3 @@ This munificence ended on May 19, 1915 when General Hubbard suddenly died of ery
 Cook embarked on an expedition aimed at climbing Mt. Everest at about this time, and by the time he returned, his chances of getting his hearing before Congress had faded. Soon thereafter, Rost turned on Cook and produced a devastating anti-Cook speech for Representative Henry Helgesen to introduce into the *Congressional Record*, sued Cook for non-payment of his lobbying services, and won a settlement of more than $3,000 for back wages.
 
 **The Burns Agency documents are samples of scores of them that are among Peary’s papers, record group XP, at NARA II.**
-
-]

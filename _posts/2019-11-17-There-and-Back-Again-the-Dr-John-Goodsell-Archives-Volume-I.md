@@ -2,7 +2,7 @@
 title: "There and Back Again: the Dr. John Goodsell Archives: Volume I"
 category: General
 ---
-[
+
 
 *![Goodsell Archive](http://babryce.com/cooktest/assets/Goodsell-Archive-247x300_omLw.jpg "Goodsell Archive")*
 
@@ -41,5 +41,3 @@ There is a short glossary of Inuit language-Engish terms. These are not in alpha
 The volume concludes with an index, which at first glance looks like the best thing in the book, but turns out to also be fatally compromised. Apparently the pagination was changed after the index was completed, shifting all the page references in it up to a point (or maybe at numerous points!). For instance, an attempt to look up the index’s listings for “Cook, Dr., Frederick A.” found that the first entry that correctly cited an item about Cook was page 675. All the other references had nothing about Dr. Cook on the pages cited, making it a chore to try to find how far and in which direction the pagination was shifted. A similar check of the entries for “Franke/Francke, Rudolph” showed the same situation. The index is also not in strict alphabetical order, nor is it complete, by any means. I found a number of references to Cook or Franke that are not cited at all, even as page shifts.
 
 The next post will review the second volume and sum up the work’s overall value.
-
-]

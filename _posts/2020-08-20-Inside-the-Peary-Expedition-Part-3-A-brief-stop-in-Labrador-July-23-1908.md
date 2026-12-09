@@ -2,7 +2,7 @@
 title: "Inside the Peary Expedition: Part 3: A brief stop in Labrador, July 23, 1908"
 category: General
 ---
-[
+
 
 ![Turnavik](http://babryce.com/cooktest/assets/Turnavik_8p6-.jpg "Turnavik")
 
@@ -56,5 +56,3 @@ Ross Marvin
 **Notes:**
 
 \* No such letter was included among the copies given to the author by Silas H. Ayer III.
-
-]

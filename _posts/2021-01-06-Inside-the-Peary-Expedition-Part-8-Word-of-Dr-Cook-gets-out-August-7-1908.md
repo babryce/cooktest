@@ -2,7 +2,7 @@
 title: "Inside the Peary Expedition, Part 8: Word of Dr. Cook gets out: August 7, 1908"
 category: General
 ---
-[
+
 
 Once Dr. Cook’s March 17 letter was retrieved from Annoatok, apparently, as Peary’s secretary, Marvin was asked to make a copy.  He couldn’t help himself from telling his friend what he learned of Cook’s movements.  A copy of Cook’s letter, with a number of transcription errors, is among Peary’s papers at NARA II.
 
@@ -67,5 +67,3 @@ Notes:
 2 Crocker Land was supposedly sighted by Peary from Cape Thomas Hubbard in 1906. However, all evidence points to Peary inventing this sighting in an attempt to attract more financial support from the rich banker George Crocker. In any case, Crocker Land does not exist.
 
 3 Annoatok, as Cook spelled it, was a seasonal hunting settlement located about 20 miles northeast of Etah.
-
-]

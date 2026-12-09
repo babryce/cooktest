@@ -2,7 +2,7 @@
 title: "Where’s Waldo?"
 category: General
 ---
-[
+
 
 If you followed this blog last year during the centennial of the Polar Controversy, you may have wondered why there have been no recent posts. That long silence corresponds exactly to the period of time—more than a year—that Frederick A. Cook kept silence. It was on this day, 100 years ago that the world officially remade his acquaintance.
 
@@ -21,5 +21,3 @@ The Doctor wouldn’t answer many questions, but he did respond when asked about
 But that was decidedly not the case. He had in mind already what he stated to the reporter in London, “I did not run away from my task, but from the intolerable conditions that were created to ruin it and to goad and harass me. What I so dearly earned may have been filched from me, but only temporarily. It will come to me just as I shall come back.”
 
 Yes, Dr. Cook was now back, and his plan was soon set in motion.
-
-]

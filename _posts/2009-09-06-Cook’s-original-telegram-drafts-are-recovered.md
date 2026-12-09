@@ -2,7 +2,7 @@
 title: "Cook’s original telegram drafts are recovered."
 category: General
 ---
-[
+
 
 ***Full details appear in the October issue of* Polar Record*.***
 
@@ -17,5 +17,3 @@ Those few pieces of torn paper might be said to embody the entire Polar Controve
 ***Cook’s second draft.***
 
 This is the second draft of Cook’s telegram he sent to the *New York Herald*, written on a standard UK telegram blank in the telegraph office in Lerwick on September 1, 1909.
-
-]

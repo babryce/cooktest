@@ -2,7 +2,7 @@
 title: "Dr. Cook artifacts 10: The Royal Copenhagen porcelains"
 category: General
 ---
-[
+
 
 On September 4, 1909 Dr. Cook landed in Copenhagen to the adulation of the masses assembled along the shore of the Danish capital’s harbor to greet the explorer as he disembarked from the *Hans Egede.*
 
@@ -38,5 +38,3 @@ The musk ox is in the possession of the Sullivan County Historical Society in Hu
 It was given by the will of Dr. Cook’s granddaughter, Janet Vetter. It is not on display at this time.
 
 **The photo of the Dr. Cook’s polar bear vase is courtesy of the late Bette Hutchinson; the photo of the musk ox is courtesy of Carol Smith.**
-
-]

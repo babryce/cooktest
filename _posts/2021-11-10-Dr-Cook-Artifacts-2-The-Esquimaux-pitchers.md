@@ -2,7 +2,7 @@
 title: "Dr. Cook Artifacts 2: The Esquimaux pitchers"
 category: General
 ---
-[
+
 
 ![1](http://babryce.com/cooktest/assets/1_OKYx.jpg "1")
 
@@ -31,5 +31,3 @@ On the way out on that ill-fated voyage, Cook stopped again at Rigolet to return
 ![IMG_0405](http://babryce.com/cooktest/assets/IMG_0405-801x1024_OKYx.jpg "IMG_0405")
 
 Today, these sturdy  stoneware pitchers remain as lasting reminders of this little known early phase of Dr. Cook’s eventful career.
-
-]

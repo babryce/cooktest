@@ -2,7 +2,7 @@
 title: "Dr. Cook Artifacts 5: The Kawin Postcard Series"
 category: General
 ---
-[
+
 
 ![Series set and box](http://babryce.com/cooktest/assets/Series-set-and-box_6uWI.jpg "Series set and box")
 
@@ -127,5 +127,3 @@ Card 46 is based on a photo taken on Cook’s 1903 expedition to Alaska. Card 48
 49-50
 
 Card 49 is based on an illustration that appeared on the cover of the French magazine *Le petit Journal.*
-
-]

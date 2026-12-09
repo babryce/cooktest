@@ -2,7 +2,7 @@
 title: "An Excursion to Ealge Island"
 category: General
 ---
-[
+
 
 ![Eagle Island](http://babryce.com/cooktest/assets/Eagle-Island4_3nNc.jpg "Eagle Island")
 
@@ -79,5 +79,3 @@ On the return, the fog held fast, but we were able to get a glimpse of Fort Gorg
 ![Fort Gorges](http://babryce.com/cooktest/assets/Fort-Gorges-300x202_3nNc.jpg "Fort Gorges")
 
 Since our excursion a small museum was opened in 2012, and the site was designated a National Historic Site in 2014.
-
-]

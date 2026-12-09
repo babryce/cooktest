@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: October 15, 1902: A Ziegler-Cook Expedition?"
 category: General
 ---
-[
+
 
 *![Mrs. Peary 1902A](http://babryce.com/cooktest/assets/Mrs.-Peary-1902A-234x300_lewA.jpg "Mrs. Peary 1902A")![Mrs. Peary 1902B](http://babryce.com/cooktest/assets/Mrs.-Peary-1902B-273x300_lewA.jpg "Mrs. Peary 1902B")*
 
@@ -53,5 +53,3 @@ Mrs. Peary’s reference to “Mrs. Ded” is a reference to Cora Dedrick, wife 
 Peary’s strategy against Dedrick was to portray him as “practically insane,” and to disregard any “insane” charges he might bring. Not only this, but Dedrick, being Peary’s doctor, not only knew that Peary was crippled by his frostbite injuries, but had developed a hernia serious enough to require a truss. Peary didn’t want any news of these conditions to be made public lest it reflect on the claims he would make regarding his achievements on his last expedition or impair his ability to gain financing for another one. Mrs. Dedrick was visited by Herbert Bridgman in an effort to influence her husband to avoid any rash statements long before Peary returned, having learned of the dispute when he led a relief expedition to check on Peary in the summer of 1901. When her husband got back, she and he were indignant at Peary’s attempted portrayal of his former doctor, and she may be referring to a statement about Peary’s physical condition published by the Associated Press. In the end, Dr. Dedrick decided not to speak publicly about the dispute, probably because he had also engaged in sexual indiscretions with an Inuit woman, and suffered from extreme guilt over it. The complex details of these incidents can be found in *Cook and Peary, the Polar Controversy, Resolved.*
 
 *Mrs. Peary’s letter is now in the Peary Family Papers at the National Archives II.*
-
-]

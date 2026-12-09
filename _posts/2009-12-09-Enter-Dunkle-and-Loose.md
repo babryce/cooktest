@@ -2,7 +2,7 @@
 title: "Enter Dunkle and Loose."
 category: General
 ---
-[
+
 
 ![dunkle-and-loose](http://babryce.com/cooktest/assets/dunkle-and-loose_4AlG.jpg "dunkle-and-loose")
 
@@ -23,5 +23,3 @@ Some editors, who saw a connection between the *Times’* scoop and the enmity i
 Time would soon tell, however, which speculations were correct, because Cook’s “proofs” had already been delivered to the Danish scientists and were locked away in a bank vault in Copenhagen when the Dunkle and Loose affidavits were published.  The question now was: did they contain Loose’s alleged forged data, or not?
 
 All those who had followed the Polar Controversy for more than three months, now awaited for the Danish decision.
-
-]

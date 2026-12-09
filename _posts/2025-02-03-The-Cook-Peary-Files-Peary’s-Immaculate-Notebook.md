@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: Peary’s Immaculate Notebook"
 category: General
 ---
-[
+
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -41,5 +41,3 @@ Congress also failed to award him the gold medal proposed in the original bill t
 **Peary’s memorandum is among the Peary Family Papers, Record Group XP, at NARA II, College Park, MD.**
 
 **Anthony’s analysis of Peary’s notebook was published in:  *Journal of Forensic Sciences*, vol. 36 [1991] 1614-24**
-
-]

@@ -2,7 +2,7 @@
 title: "Inside the Peary Expedition: Part 5: The Roosevelt reaches the native settlements, August 3, 1908"
 category: General
 ---
-[
+
 
 ![August 3  1](http://babryce.com/cooktest/assets/August-3-12-674x1024_8p6-.jpg "August 3  1")
 
@@ -95,5 +95,3 @@ Ross Marvin
 6  George A Wardwell, the Chief Engineer.
 
 7   John Murphy.
-
-]

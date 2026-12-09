@@ -2,7 +2,7 @@
 title: "Dr. Cook Artifacts 7: Dr. Cook at the Movies"
 category: General
 ---
-[
+
 
 Not long after returning to the United States from nearly a year of “exile,” in December 1910, Dr. Cook went to Chicago, then the center of the film industry.
 
@@ -35,5 +35,3 @@ As can be seen from this letter to Cook from John W. Ruskin, a then popular lect
 **The ad and article appeared in *Moving Picture World*, Volume 8, no. 8, February 25, 1911.**
 
 **The letter is in the Papers of Frederick A. Cook held in the manuscript division of the Library of Congress.**
-
-]

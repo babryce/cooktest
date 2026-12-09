@@ -2,7 +2,7 @@
 title: "Dr. Cook Artifacts 4: The Portrait Mug"
 category: General
 ---
-[
+
 
 ![IMG_0837](http://babryce.com/cooktest/assets/IMG_0837-1024x980_OKYx.jpg "IMG_0837")
 
@@ -27,5 +27,3 @@ There is a similar portrait mug of William Howard Taft. Whether it is directly r
 ![IMG_0840](http://babryce.com/cooktest/assets/IMG_0840-1024x571_OKYx.jpg "IMG_0840")
 
 Although probably unrelated to the Cook and Peary mugs, the Taft makes a fine show standing as a buffer between the two rival explorers.  Considering the relative frequency the Peary comes onto the market compared to the Cook indicates that the Cook mug is far, far more scarce.
-
-]

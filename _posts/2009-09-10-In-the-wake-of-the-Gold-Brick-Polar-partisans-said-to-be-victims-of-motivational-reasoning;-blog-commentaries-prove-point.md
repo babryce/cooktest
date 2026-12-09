@@ -2,7 +2,7 @@
 title: "In the wake of the Gold Brick: Polar partisans said to be victims of “motivational reasoning”; blog commentaries prove point."
 category: General
 ---
-[
+
 
 ***September 10 is a notable day in the history of the Polar Controversy.***
 
@@ -70,5 +70,3 @@ As to the quote from this author about Mr. Rawlins, that comes from my book, *Co
 This change of view came with more evidence.  But a change of view based on additional evidence will never come to some.  Evidence, “the facts” and even Truth itself doesn’t matter and can’t phase the motivational reasoners of the Frederick A. Cook Society.  To this day, 12 years after it was published, not one of its members has ever been able to contradict a single salient piece of the extensive documentary and circumstantial evidence presented in my book that shows, beyond a reasonable doubt, that their namesake never climbed Mt. McKinley or was ever within 400 miles of the North Pole.
 
 Yet, as Mr. Tierney quotes, “There will be a Cook [and Peary, and Henson] party till the end of time.”  Anything is believable if you suffer from “motivational reasoning” or unreasonable motivations.
-
-]

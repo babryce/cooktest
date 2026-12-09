@@ -2,7 +2,7 @@
 title: "Centennial of the publication of MAP"
 category: General
 ---
-[
+
 
 ![Cook and flag](http://babryce.com/cooktest/assets/Cook-and-flag-270x300_GlUx.jpg "Cook and flag")***My Attainment of the Pole***  
 Cook’s “final summary” of his expedition was a long time in coming. Cook had become so notorious after the Copenhagen decision that no legitimate publisher would touch his narrative.  
@@ -55,5 +55,3 @@ But the most damaging evidence comes from Cook’s own hand in the form of the d
 When the various versions of his polar journey contained in his various notebooks are compared, Cook gives different observed locations on the same date, and various major events, such as his discovery of Bradley Land, occur on different dates. There can be no legitimate justification for these discrepancies, especially the failure of dates and latitudes in his notebooks to match the “original field notes,” if those notes were genuine. Rather the inconsistencies of his own accounts of the events of his expedition, written in his own hand in his contemporaneous notebooks kept on his polar journey, are the badges of fraud.
 
 Cook was a remarkable man in many ways, with many real accomplishments to his credit, but he was never satisfied with his real experiences, remarkable as they were. He always wanted more and knew how to embellish even remarkable experiences to make them extraordinary, and to do so in a way that would convince his audience that they were completely plausible. There are ample examples in *My Attainment of the Pole.*
-
-]

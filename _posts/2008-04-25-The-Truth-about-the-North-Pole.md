@@ -2,7 +2,7 @@
 title: "The Truth about the North Pole"
 category: General
 ---
-[
+
 
 When Dr. Cook returned to the United States in late December 1910 after a year of self-imposed exile following the rejection of his “proofs” to have discovered the North Pole by the University of Copenhagen, he said he had no intention to give lectures or otherwise try to reestablish his claim. But in January 1911, Cook was reported in Chicago, then the movie capital of the country, to establish something called the North Pole Moving Picture Company.
 
@@ -19,5 +19,3 @@ At first, the audience listened patiently, but as he went on, they became restle
 Whether Cook ever showed this film again is doubtful. Totally forgotten until the publication of Cook and Peary, the Polar Controversy, Resolved, it was only known from a stenographic record of Cook’s appearance discovered by the author in Robert Peary’s personal papers at the National Archives in 1991. Supposed lost, a print of Cook’s film was later discovered in a footage archive in San Francisco.
 
 Here you can view it in its entirety.
-
-]

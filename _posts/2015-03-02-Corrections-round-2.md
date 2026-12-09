@@ -2,7 +2,7 @@
 title: "Corrections: round 2"
 category: General
 ---
-[
+
 
 Anyone who purchased a copy of *The Lost Polar Notebook of Dr. Frederick A. Cook* between May 22, 2014 and March 1, 2015 should make note of these changes to the text. This is envisioned as the last major revision of the text. Any future corrections will accumulate on an errata sheet and not be made to the text unless some major error comes to light.
 
@@ -21,5 +21,3 @@ page 334, last line: “actinic” should be non-actinic
 page 338: A new page was substituted here featuring the first publication of one of Cook’s pictures taken on his North Pole attempt. A future News entry will reproduce this page with commentary.  
 page 363: the errata sheet entry for “p. 287” should read p. 207  
 page 345: last paragraph, line 4: “C.E. Rost” should read E.C. Rost
-
-]

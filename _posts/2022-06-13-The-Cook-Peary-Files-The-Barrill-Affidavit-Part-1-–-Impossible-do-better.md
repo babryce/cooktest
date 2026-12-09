@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: The Barrill Affidavit: Part 1 – “Impossible do better.”"
 category: General
 ---
-[
+
 
 This is the 18th in a series examining significant unpublished documents related to the Polar Controversy.
 
@@ -51,5 +51,3 @@ On that day Ashton drew a customer’s draft for $5,000 on the Fidelity Trust Co
 ![Check](http://babryce.com/cooktest/assets/Check1-1024x475_6uWI.jpg "Check")
 
 **All the items reproduced here except the portrait of James Ashton are in the Peary Family Papers at National Archives II, College Park, MD.**
-
-]

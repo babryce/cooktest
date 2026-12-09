@@ -2,7 +2,7 @@
 title: "The 125th Anniversary of the Belgian Antarctic Expedition: An unpublished paper."
 category: General
 ---
-[
+
 
 *The ongoing series on the “Eskimo Testimony” will resume next month.*
 
@@ -19,5 +19,3 @@ If the society had known my conclusions in advance, I would not have been invite
 ![1997-1](http://babryce.com/cooktest/assets/1997-11_6uWI.jpg "1997-1")
 
 ![1997-2](http://babryce.com/cooktest/assets/1997-2_6uWI.jpg "1997-2")![1997-3](http://babryce.com/cooktest/assets/1997-3_6uWI.jpg "1997-3")![1997-4](http://babryce.com/cooktest/assets/1997-4_6uWI.jpg "1997-4")![1997-5](http://babryce.com/cooktest/assets/1997-5_6uWI.jpg "1997-5")![1997-6](http://babryce.com/cooktest/assets/1997-6_6uWI.jpg "1997-6")![1997-7](http://babryce.com/cooktest/assets/1997-7_6uWI.jpg "1997-7")![1997-8](http://babryce.com/cooktest/assets/1997-8_6uWI.jpg "1997-8")![1997-9](http://babryce.com/cooktest/assets/1997-9_6uWI.jpg "1997-9")
-
-]

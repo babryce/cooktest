@@ -2,7 +2,7 @@
 title: "Inside the Peary Expedition: Part 2: The Expedition arrives at Sydney, July 14, 1908"
 category: General
 ---
-[
+
 
 ![Sydney](http://babryce.com/cooktest/assets/Sydney_8p6-.jpg "Sydney")
 
@@ -104,5 +104,3 @@ Ross Marvin
 12 That is, he would like to go with Peary to the North Pole.
 
 *Copies of Marvin’s handwritten letters were given to the author by Silas H. Ayer III, who was the grandson of Louis Bement. They have never before been reproduced in whole. The copy of this letter is cut off on the right margin. The incomplete or missing words have been supplied by the author.*
-
-]

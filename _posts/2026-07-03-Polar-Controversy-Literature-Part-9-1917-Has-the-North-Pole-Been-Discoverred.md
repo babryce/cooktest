@@ -2,7 +2,7 @@
 title: "Polar Controversy Literature Part 9: 1917: Has the North Pole Been Discoverred?"
 category: General
 ---
-[
+
 
 ![Has the North Pole been discovered](http://babryce.com/cooktest/assets/Has-the-North-Pole-been-discovered_hzBa.jpg "Has the North Pole been discovered")
 
@@ -17,5 +17,3 @@ By 1917, when Hall published his book under the title, *Has the North Pole Been 
 The analysis of Hall’s book, which I published in *Cook & Peary, the Polar Controversy, resolved* in 1997, needs nothing added to it here:![HNPBD 1](http://babryce.com/cooktest/assets/HNPBD-11-1023x607_hzBa.jpg "HNPBD 1")![hnpbd 2](http://babryce.com/cooktest/assets/hnpbd-23-683x1024_hzBa.jpg "hnpbd 2")
 
 ![hnpbd 3](http://babryce.com/cooktest/assets/hnpbd-31-694x1024_hzBa.jpg "hnpbd 3")
-
-]

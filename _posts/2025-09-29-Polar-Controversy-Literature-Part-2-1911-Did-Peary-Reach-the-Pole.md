@@ -2,7 +2,7 @@
 title: "Polar Controversy Literature Part 2: 1911: Did Peary Reach the Pole?"
 category: General
 ---
-[
+
 
 *This is the second in an occasional series that will examine the published literature in book form relevant to the details of the Polar Controversy. These books will be discussed in the order they were published.*
 
@@ -33,5 +33,3 @@ Instead he attributed Peary’s failure to inadequate observations and the diffi
 In any case, in his introduction he stated that his motivation in writing the book was not to disparage Peary, but to suggest that the monumental doubts his narrative raised also raised the possibility that an English expedition could still capture the Pole for the British Empire’s own glory. At its conclusion, He excused the award of a special gold medal to Peary by the Royal Geographical Society as possibly due to “certain diplomatic considerations,” rather than the strength of his “proofs.” Whether Lewin was aware at the time he was writing that the inscription on the medal said that it was being awarded for “Arctic Explorations 1886-1909” rather than for discovering the North Pole, is not known.
 
 Whether or not he actually felt Peary was guiltless in 1911, twenty-five years later Lewin would write another book on the same subject, and in the interim had found cause to eat every word of this earlier evaluation of Peary’s character.
-
-]

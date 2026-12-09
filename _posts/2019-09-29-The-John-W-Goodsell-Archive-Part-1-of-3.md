@@ -2,7 +2,7 @@
 title: "The John W. Goodsell Archive: Part 1 of 3"
 category: General
 ---
-[
+
 
 ![Dr. John W. Goodsell](http://babryce.com/cooktest/assets/Dr.-John-W.-Goodsell-207x300_omLw.jpg "Dr. John W. Goodsell")
 
@@ -35,5 +35,3 @@ Finally, I decided to just take the plunge. After all, “There and Back Again�
 As for the first, on one of the preliminary pages was an advertisement offering leftover copies of *On Polar Trails* at $5 a copy, “while supplies last.” So much for Goodsell’s story as retold by Donald W. Whisenhunt having appeal “to today’s reader,” or those of the last 38 years for that matter!
 
 In my next two blog posts I will give an analysis of what this publication contains, the good, the bad and the ugly, but—spoiler alert—for those with $140 to spare, I’d say save your money.
-
-]

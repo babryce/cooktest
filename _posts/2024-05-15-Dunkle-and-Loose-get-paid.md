@@ -2,7 +2,7 @@
 title: "Dunkle and Loose get paid"
 category: General
 ---
-[
+
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -49,5 +49,3 @@ Its content definitely places the date of the letter before the last day of 1909
 All along, Dunkle and Loose might have intended to play both sides of the street. Even if Cook had paid them a significant amount, or especially if the Danes had accepted Loose’s calculations as Cook’s originals and certified his claim to the Pole, the value of the story would have only increased, because revealing that the calculations that won their approval were Loose’s, not Cook’s, would have been iron-clad proof of Cook’s fakery. They might have then turned around and sold their story to the *Times* for an additional big payday. But Cook never used Loose’s calculations, and, in fact, no one to this day claims to have ever seen them after the face. But neither did he include them, or anything similar to them in the material he sent to Copenhagen in proof of his claim. Therefore, the value of their affidavits to Hubbard was severely diminished, and the final price they received was less than the amount Cook was originally to pay them, according to their affidavit. What they received is equivalent to about $76,500 today.
 
 **The documents shown here can be found at the New York Public Library in the New York Times Company Records / Adolph S. Ochs Papers, Box 77, Folder 3. Darrell Hartman’s book, *Battle of Ink and Ice*, is published by Viking.**
-
-]

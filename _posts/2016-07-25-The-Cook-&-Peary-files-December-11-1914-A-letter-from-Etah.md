@@ -2,7 +2,7 @@
 title: "The Cook & Peary files: December 11, 1914: A letter from Etah."
 category: General
 ---
-[
+
 
 *This is the third in a series examining significant unpublished documents associated with the Polar Controversy.* ![Crocker Land Expedition letterhead](http://babryce.com/cooktest/assets/Crocker-Land-Expedition-letterhead-1024x300_3nNc.jpg "Crocker Land Expedition letterhead")When the Crocker Land Expedition arrived in Greenland, the ship’s captain was unwilling to risk the crossing of Smith Sound to land the expedition near Bache Peninsula on Ellesmere Island, the preferred site of its winter headquarters. So Donald MacMillan was compelled to winter at Etah, site of a permanent Inuit settlement about 30 miles to the east in Greenland. After he proved that Peary’s Crocker Land didn’t exist in the spring of 1914, MacMillan settled in for his second winter there. He had not forgotten the other purposes he had outlined to Herbert Bridgman in 1909 (see previous post).![Crocker Land letter](http://babryce.com/cooktest/assets/Crocker-Land-letter-287x300_3nNc.jpg "Crocker Land letter")
 
@@ -41,5 +41,3 @@ Sincerely yours,
 When Hubbard checked Peary’s feelings on the matter, he emphatically vetoed the idea of bringing Cook’s Inuit companions. Peary felt he had the situation under control and wanted nothing to do with any such unpredictable things like that Etukishuk might say. Peary was trailing Cook’s every move with the help of the Burns Detective agency, financed by General Hubbard, and placing anti-Cook propaganda in the hands of the Press and prominent citizens in every place he attempted to tell his story of being shorn of his rightful glory by the machinations of the Peary Arctic Club.
 
 **The original of this letter is among the Peary Family Collection at the National Archives II in College Park, Md.**
-
-]

@@ -2,7 +2,7 @@
 title: "Inside the Peary Expedition, Part 9: August 10, 1908: Rudolph Franke returns"
 category: General
 ---
-[
+
 
 On August 10, Dr. Goodsell wrote in his diary:
 
@@ -93,5 +93,3 @@ Surgeon
 “Peary Arctic Club Expedition”
 
 A typed copy of Goodsell’s diary and his official report are at NARA II.
-
-]

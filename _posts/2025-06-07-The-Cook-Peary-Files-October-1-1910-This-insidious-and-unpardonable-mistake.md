@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: October 1, 1910: “This insidious and unpardonable mistake”"
 category: General
 ---
-[
+
 
 *This is the latest in a series of posts that publish for the first time significant documents related to the Polar Controversy.*
 
@@ -25,5 +25,3 @@ However, the same map appeared in the 1910 edition of Adolphus W. Greely’s boo
 Peary despised Greely, and came to believe he was supplying anti-Peary material to Congress to provoke an investigation of Peary’s own claim to have reached the pole. The publication of this map surely did nothing to discourage that belief.
 
 **The Stokes letter is among the Peary papers in Record Group XP, at NARA II**.
-
-]

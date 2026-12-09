@@ -2,7 +2,7 @@
 title: "The Cook-Peary Files: October 15, 1909: Herbert Bridgman declines"
 category: General
 ---
-[
+
 
 *This is the 11th in a series examining significant unpublished documents related to the Polar Controversy.*
 
@@ -26,5 +26,3 @@ This is eerily prophetic of the means by which Peary attempted to discredit Cook
 It was most unlikely indeed that Bridgman would have any interest in planning ceremonies to honor Peary’s rival, and Bridgman declined. He forwarded Coler’s letter to Peary with the comment, “No later developments on this. Sept 16 HLB.”
 
 *The letter is among Peary’s papers now at the National Archives II in College Park, MD.*
-
-]
