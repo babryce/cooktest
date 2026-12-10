@@ -35,8 +35,8 @@ encoding: utf-8 # Make sure the encoding is right
 title: "Polar History" # Site name or title
 blog_title: "From Hero to Humbug" # Banner and <title> text on the news pages and posts
 blog_tagline: "News" # Line shown under the banner title
-logo: "/enternav/cookport.jpg" # Site logo
-# favicon: "/favicon.ico" # Uncomment to add custom favicon, or leave as is to use site logo
+# logo: "/assets/tinyProfile.gif" # Site logo
+favicon: "/assets/tinyProfile.gif" # Uncomment to add custom favicon, or leave as is to use site logo
 description: "Stuff"
 url: "http://babryce.com/cooktest" # Site url
 baseurl: "http://babryce.com/cooktest"
