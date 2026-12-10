@@ -6,7 +6,7 @@ category: General
 
 **![Frederick Cook in NY](<http://babryce.com/cooktest/assets/Frederick-Cook-in-NY-150x150_4AlG.jpg> "Frederick Cook in NY")*A Busy Week***
 
-A hundred years ago, this was a busy week in the Polar Controversy.   [Peary’s long awaited “proofs”](<http://timestraveler.blogs.nytimes.com/2009/10/13/peary-reports-on-cooks-north-pole-claim/)> that Dr. Cook had not been to the North Pole were released in the form of a statement alleged to have been made by the two Inuit who accompanied him, along with a map on which they were said to have traced his actual route, which indicated he had turned back when still in sight of land.  This map had been sent to newspapers around the country by the Associated Press on October 4 with the instructions:
+A hundred years ago, this was a busy week in the Polar Controversy.   [Peary’s long awaited “proofs”](<http://timestraveler.blogs.nytimes.com/2009/10/13/peary-reports-on-cooks-north-pole-claim/>) that Dr. Cook had not been to the North Pole were released in the form of a statement alleged to have been made by the two Inuit who accompanied him, along with a map on which they were said to have traced his actual route, which indicated he had turned back when still in sight of land.  This map had been sent to newspapers around the country by the Associated Press on October 4 with the instructions:
 
 ![Peary's map](<http://babryce.com/cooktest/assets/Pearys-map1-244x300_4AlG.jpg> "Peary's map")“Editors: The foregoing map is for use in connection with Robert E. Peary’s statement and it is to be held until this statement reaches you and is released.  This statement will be mailed or telegraphed in time for publication with the map in morning papers of Wednesday, Oct. 13.”
 
@@ -14,7 +14,7 @@ It was signed Charles S.Diehl, Assistant General Manager, The Associated Press.
 
 **![Barrill Affidavit](<http://babryce.com/cooktest/assets/Barrill-Affidavit_4AlG.bmp> "Barrill Affidavit")**
 
-The next day, the other shoe fell in the form of an [affidavit by Edward N. Barrill,](<http://timestraveler.blogs.nytimes.com/2009/10/15/cooks-guide-disputes-his-mt-mckinley-claim/)> Cook’s only companion on his attempt to climb Mt. McKinley in Alaska in 1906.  It said Cook’s claim to have succeeded in this was a complete fraud and that the famous picture of himself standing atop the summit a fake taken miles away from the great peak and many thousands of feet lower than the actual summit.
+The next day, the other shoe fell in the form of an [affidavit by Edward N. Barrill,](<http://timestraveler.blogs.nytimes.com/2009/10/15/cooks-guide-disputes-his-mt-mckinley-claim/>) Cook’s only companion on his attempt to climb Mt. McKinley in Alaska in 1906.  It said Cook’s claim to have succeeded in this was a complete fraud and that the famous picture of himself standing atop the summit a fake taken miles away from the great peak and many thousands of feet lower than the actual summit.
 
 On October 15, Barrill’s entire diary was published by the *New York Globe*.  It seemed to corroborate Cook’s story of a successful climb, but Barrill said those passages had all been dictated by Dr. Cook to bolster his contemplated narrative of a fake ascent.
 
@@ -36,4 +36,4 @@ The whereabouts of the medal was unknown until it was uncovered in the collectio
 
 ![Arctic Club medal obverse](<http://babryce.com/cooktest/assets/Arctic-Club-medal-obverse-150x150_4AlG.jpg> "Arctic Club medal obverse")
 
-This photograph of the medal appears on the website of the Frederick A. Cook Society, where it can be viewed for an [enlargement of its details](<http://www.cookpolar.org/arcticclubmedal-enlargement.htm).>
+This photograph of the medal appears on the website of the Frederick A. Cook Society, where it can be viewed for an [enlargement of its details](<http://www.cookpolar.org/arcticclubmedal-enlargement.htm>).
