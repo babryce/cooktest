@@ -22,11 +22,11 @@ But it was on this day a hundred years ago that Peary sent this famous message:
 
 The *New York Herald* didn’t want to wait and instead asked for the “proof” immediately.  After all, it had paid $3,000 to Cook for his exclusive account and had devoted it’s entire front page to Cook’s discovery only eight days before.
 
-![bigscoop](http://babryce.com/cooktest/assets/bigscoop1-221x300_4AlG.jpg "bigscoop")
+![bigscoop](<http://babryce.com/cooktest/assets/bigscoop1-221x300_4AlG.jpg> "bigscoop")
 
 The *Herald* had given Peary similar coverage on September 7:
 
-![Peary returns](http://babryce.com/cooktest/assets/Peary-returns5-212x300_4AlG.jpg "Peary returns")
+![Peary returns](<http://babryce.com/cooktest/assets/Peary-returns5-212x300_4AlG.jpg> "Peary returns")
 
 When “proof” was not forthcoming, Peary pleading that he had only seen “fragmentary” and “contradictory” reports of Cook’s claims, the Herald editorialized:  “If the information he possess is too fragmentary and contradictory to permit of his controverting Dr. Cook’s story, it would have been, to say the least, more dignified to wait until he obtained the correct story before launching his charges.”
 
@@ -34,7 +34,7 @@ Ironically, in hurling his gold brick, Peary inevitably opened up his own unsupp
 
 ***Did you know that Cook was a Democrat and Peary a Republican? No, really, it’s true.***
 
-Now, John Tierney, the *New York Times* science writer, in his [Findings](http://www.nytimes.com/2009/09/08/science/08tier.html?_r=/&ref+science) column for September 8 and an additional  post on his blog [TierneyLab](http://tierneylab.blogs.nytimes.com/2009/09/07/who-was-first-at-the-north-pole/#more-5663), recalls the dispute and the doubts, and then attempts to explain why each man had such devoted followers from the outset and why belief in the explorers’ claims lingers in a few even today.  He compares them to political partisans, describing both groups as victims of what psychologists call “motivational reasoning.”  Like the reality of Cook’s and Peary’s claim to the North Pole, he writes, it’s all in their heads and nowhere else.
+Now, John Tierney, the *New York Times* science writer, in his [Findings](<http://www.nytimes.com/2009/09/08/science/08tier.html?_r=/&ref+science)> column for September 8 and an additional  post on his blog [TierneyLab](<http://tierneylab.blogs.nytimes.com/2009/09/07/who-was-first-at-the-north-pole/#more-5663),> recalls the dispute and the doubts, and then attempts to explain why each man had such devoted followers from the outset and why belief in the explorers’ claims lingers in a few even today.  He compares them to political partisans, describing both groups as victims of what psychologists call “motivational reasoning.”  Like the reality of Cook’s and Peary’s claim to the North Pole, he writes, it’s all in their heads and nowhere else.
 
 ***Only a few blog comments show reasons unmotivated.***
 
@@ -63,7 +63,7 @@ Gibbons claims the *New York Times* ignored their centennial gathering in New Yo
 
 ***Honestly,  when presented with new evidence and better data,  sometimes you have to admit you were wrong.***
 
-As for Mr. Rawlins’s “strange little mag” anyone who wants to can examine it and judge for themselves if it is a serious publication, as Mr. Tierney’s blog has provided a link to its online version.  The name of the journal is [*DIO*](http://www.dioi.org/); but it is occasionally published under the sub-title given by Gibbons.  That’s a Rawlins joke, reserved for exposures of wildly aberrant scientific “findings,” “fieldwork” and “scholarship,” such as the Frederick A. Cook Society specializes in.
+As for Mr. Rawlins’s “strange little mag” anyone who wants to can examine it and judge for themselves if it is a serious publication, as Mr. Tierney’s blog has provided a link to its online version.  The name of the journal is [*DIO*](<http://www.dioi.org/);> but it is occasionally published under the sub-title given by Gibbons.  That’s a Rawlins joke, reserved for exposures of wildly aberrant scientific “findings,” “fieldwork” and “scholarship,” such as the Frederick A. Cook Society specializes in.
 
 As to the quote from this author about Mr. Rawlins, that comes from my book, *Cook and Peary, the Polar Controversy, Resolved*, published in 1997.  That was my opinion then.  At that time, I had only data from Mr. Rawlins’s book, *Peary at the North Pole: Fact or Fiction?,* and two live appearances from which to make a judgment.  Although I still think his style of rhetoric and individual sense of humor sometimes works against his message, and have often told him so, I now have known him for more than a decade and I have a different opinion of him.  He is a very thoughtful person to whom Truth, whatever it is, means a lot, and because it does, he is one of the most honest persons I have ever known.  He has even been known to admit that he was mistaken.
 

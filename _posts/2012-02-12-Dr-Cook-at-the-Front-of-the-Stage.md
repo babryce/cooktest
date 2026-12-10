@@ -28,4 +28,4 @@ At the time Cook and Peary was being written I discovered Bridgman’s transcrip
 
 You can see the entire film Cook showed that evening at the Manhattan Opera House by pressing Contol while clicking this link:
 
-http://archive.org/details/TruthAbo1912
+<http://archive.org/details/TruthAbo1912>

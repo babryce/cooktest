@@ -4,11 +4,11 @@ category: General
 ---
 
 
-![dunkle-and-loose](http://babryce.com/cooktest/assets/dunkle-and-loose_4AlG.jpg "dunkle-and-loose")
+![dunkle-and-loose](<http://babryce.com/cooktest/assets/dunkle-and-loose_4AlG.jpg> "dunkle-and-loose")
 
 ***The paper that does things***
 
-Today the *New York Times* enjoys a preeminent place in American media, and this day marks the hundredth anniversary of a little known media event that could be said to mark the beginning of the upward rise of the paper to its current status.  On this day in 1909 the *Times* devoted nearly three whole pages to the individual affidavits of two unknown men:  one an insurance salesman named [George H. Dunkle](http://timesmachine.nytimes.com/browser/1909/12/09/101749574/article-view), and the other an itinerant Norwegian sea captain, [August W. Loose](http://timesmachine.nytimes.com/browser/1909/12/09/101749578/article-view).  In two separate sworn statements, they claimed to have been hired by Frederick A. Cook to manufacture a set of astronomical observations that would deceive the scientists at the University of Copenhagen, who had agreed to examine Cook’s “proofs,” that he had reached the North Pole on April 21, 1908.
+Today the *New York Times* enjoys a preeminent place in American media, and this day marks the hundredth anniversary of a little known media event that could be said to mark the beginning of the upward rise of the paper to its current status.  On this day in 1909 the *Times* devoted nearly three whole pages to the individual affidavits of two unknown men:  one an insurance salesman named [George H. Dunkle](<http://timesmachine.nytimes.com/browser/1909/12/09/101749574/article-view),> and the other an itinerant Norwegian sea captain, [August W. Loose](<http://timesmachine.nytimes.com/browser/1909/12/09/101749578/article-view).>  In two separate sworn statements, they claimed to have been hired by Frederick A. Cook to manufacture a set of astronomical observations that would deceive the scientists at the University of Copenhagen, who had agreed to examine Cook’s “proofs,” that he had reached the North Pole on April 21, 1908.
 
 This was a master stroke in the ongoing Polar Controversy, and it is no exaggeration to say that the prestige the paper gained by ultimately coming out on the winning side in the great dispute between Cook and Peary contributed largely to its ascent and the eventual decline of the *New York Herald*, which had backed Cook.  As one commentator put it at the time, “The great victory won by the *New York Times* in the polar controversy … is recognized… the world over … as making more firm the reputation of the *Times* as a newspaper that does things.”
 
